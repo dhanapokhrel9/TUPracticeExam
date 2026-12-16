@@ -60,7 +60,7 @@ async function initApp() {
     matchingSetsData = await matchingRes.json();
 
     renderConcepts();
-    switchExerciseCategory('articles');
+    switchExerciseCategory(currentCategory);
   } catch (error) {
     console.error("Error loading JSON data:", error);
     conceptsContainer.innerHTML = `<div class="loading-state">Failed to load data. Ensure you run via Live Server and have Data/matching.json created.</div>`;
@@ -75,19 +75,19 @@ function renderConcepts() {
     const card = document.createElement('article');
     card.className = 'concept-card';
 
-    const rulesList = item.rulesEn.map(rule => `<li>${rule}</li>`).join('');
+    const rulesList = (item.rulesEn || []).map(rule => `<li>${rule}</li>`).join('');
     const examplesList = item.examples ? item.examples.map(ex => `<li>${ex}</li>`).join('') : '';
 
     card.innerHTML = `
-      <div class="card-tag">${item.tag}</div>
-      <h2>${item.title}</h2>
+      <div class="card-tag">${item.tag || ''}</div>
+      <h2>${item.title || ''}</h2>
       <div class="lang-block en">
         <p><strong>English Rules:</strong></p>
         <ul>${rulesList}</ul>
       </div>
       <div class="lang-block np">
         <p><strong>नेपाली व्याख्या:</strong></p>
-        <p>${item.explanationNp}</p>
+        <p>${item.explanationNp || ''}</p>
       </div>
       ${item.examples ? `
         <div class="lang-block examples">
@@ -112,38 +112,47 @@ function switchExerciseCategory(category) {
   if (category === 'matching') {
     standardExView.classList.add('hidden');
     matchingExView.classList.remove('hidden');
-    if (matchingSetsData.length > 0) {
-      loadMatchingSet(currentMatchIndex);
-    }
+    currentMatchIndex = 0;
+    loadMatchingSet(currentMatchIndex);
   } else {
     matchingExView.classList.add('hidden');
     standardExView.classList.remove('hidden');
 
     if (category === 'articles') {
       filteredExercises = allExercisesData.filter(ex =>
-        ex.type.toLowerCase().includes('article')
+        (ex.type || '').toLowerCase().includes('article')
       );
     } else {
-      // Grammar & Rearrange (excludes single-line matching and articles)
-      filteredExercises = allExercisesData.filter(ex =>
-        !ex.type.toLowerCase().includes('article') &&
-        !ex.type.toLowerCase().includes('sentence matching')
-      );
+      filteredExercises = allExercisesData.filter(ex => {
+        const t = (ex.type || '').toLowerCase();
+        return !t.includes('article') && !t.includes('matching');
+      });
     }
 
     currentExIndex = 0;
-    if (filteredExercises.length > 0) {
-      loadExercise(currentExIndex);
-    }
+    loadExercise(currentExIndex);
   }
 }
 
 // Render Standard Exercise Item
 function loadExercise(index) {
-  const ex = filteredExercises[index];
-  exCounter.innerText = `Problem ${index + 1} of ${filteredExercises.length}`;
-  exType.innerText = ex.type;
-  exPrompt.innerText = ex.prompt;
+  if (!Array.isArray(filteredExercises) || filteredExercises.length === 0) {
+    exCounter.innerText = 'Problem 0 of 0';
+    exType.innerText = 'No Exercises';
+    exPrompt.innerText = 'No items found for this category yet.';
+    exHint.innerText = '';
+    userInput.value = '';
+    feedbackBox.classList.add('hidden');
+    return;
+  }
+
+  const safeIndex = Math.max(0, Math.min(index, filteredExercises.length - 1));
+  currentExIndex = safeIndex;
+  const ex = filteredExercises[safeIndex];
+
+  exCounter.innerText = `Problem ${safeIndex + 1} of ${filteredExercises.length}`;
+  exType.innerText = ex.type || 'Exercise';
+  exPrompt.innerText = ex.prompt || '';
   exHint.innerText = ex.hint ? `Hint: ${ex.hint}` : '';
   userInput.value = '';
   feedbackBox.classList.add('hidden');
@@ -151,15 +160,17 @@ function loadExercise(index) {
 
 // Check Standard Exercise Answer
 checkBtn.addEventListener('click', () => {
+  if (!Array.isArray(filteredExercises) || filteredExercises.length === 0) return;
+
   const ex = filteredExercises[currentExIndex];
   const userText = userInput.value.trim().toLowerCase().replace(/\.$/, '');
-  const correctText = ex.answer.toLowerCase().replace(/\.$/, '');
-  
-  feedbackBox.classList.remove('hidden');
-  feedbackCorrect.innerText = `Correct Answer: ${ex.answer}`;
-  feedbackExplain.innerText = `English: ${ex.explanationEn}\nनेपाली: ${ex.explanationNp}`;
+  const correctText = (ex.answer || '').toLowerCase().replace(/\.$/, '');
 
-  if (userText === correctText) {
+  feedbackBox.classList.remove('hidden');
+  feedbackCorrect.innerText = `Correct Answer: ${ex.answer || ''}`;
+  feedbackExplain.innerText = `English: ${ex.explanationEn || ''}\nनेपाली: ${ex.explanationNp || ''}`;
+
+  if (userText && userText === correctText) {
     feedbackStatus.innerText = "✓ Correct!";
     feedbackStatus.className = "status correct";
   } else {
@@ -170,25 +181,34 @@ checkBtn.addEventListener('click', () => {
 
 // Render Interactive Matching Set (Question 2)
 function loadMatchingSet(index) {
-  const set = matchingSetsData[index];
-  matchCounter.innerText = `Set ${index + 1} of ${matchingSetsData.length}`;
-  matchTitle.innerText = set.title;
+  if (!Array.isArray(matchingSetsData) || matchingSetsData.length === 0) {
+    matchCounter.innerText = 'Set 0 of 0';
+    matchTitle.innerText = 'No Matching Sets';
+    columnBList.innerHTML = '';
+    matchingRowsContainer.innerHTML = '';
+    matchFeedbackBox.classList.add('hidden');
+    return;
+  }
+
+  const safeIndex = Math.max(0, Math.min(index, matchingSetsData.length - 1));
+  currentMatchIndex = safeIndex;
+  const set = matchingSetsData[safeIndex];
+
+  matchCounter.innerText = `Set ${safeIndex + 1} of ${matchingSetsData.length}`;
+  matchTitle.innerText = set.title || 'Question 2: Sentence Matching';
   matchFeedbackBox.classList.add('hidden');
 
-  // Render Column B Reference Options
-  const colBHtml = set.columnB.map(opt => `
+  const colBHtml = (set.columnB || []).map(opt => `
     <div class="col-b-item"><strong>${opt.key}.</strong> ${opt.text}</div>
   `).join('');
   columnBList.innerHTML = `<div class="column-b-title">Column B (Endings)</div>${colBHtml}`;
 
-  // Build Dropdown Options
   const dropdownOptions = `
     <option value="">-- Select ending from Column B --</option>
-    ${set.columnB.map(opt => `<option value="${opt.key}">${opt.key}. ${opt.text}</option>`).join('')}
+    ${(set.columnB || []).map(opt => `<option value="${opt.key}">${opt.key}. ${opt.text}</option>`).join('')}
   `;
 
-  // Render Column A Rows
-  matchingRowsContainer.innerHTML = set.items.map((item, idx) => `
+  matchingRowsContainer.innerHTML = (set.items || []).map((item, idx) => `
     <div class="match-row" id="match-row-${idx}">
       <div class="match-stem"><strong>${idx + 1}.</strong> ${item.stem}</div>
       <select class="match-select" data-row-index="${idx}">
@@ -200,13 +220,16 @@ function loadMatchingSet(index) {
 
 // Check Matching Set Answers
 checkMatchBtn.addEventListener('click', () => {
+  if (!Array.isArray(matchingSetsData) || matchingSetsData.length === 0) return;
+
   const set = matchingSetsData[currentMatchIndex];
+  const items = set.items || [];
   const selects = matchingRowsContainer.querySelectorAll('.match-select');
   let score = 0;
 
   selects.forEach((select, idx) => {
     const rowEl = document.getElementById(`match-row-${idx}`);
-    const correctKey = set.items[idx].answerKey;
+    const correctKey = items[idx]?.answerKey;
     rowEl.classList.remove('row-correct', 'row-incorrect');
 
     if (select.value === correctKey) {
@@ -218,17 +241,16 @@ checkMatchBtn.addEventListener('click', () => {
   });
 
   matchFeedbackBox.classList.remove('hidden');
-  matchStatus.innerText = `Score: ${score} / ${set.items.length} Correct`;
-  matchStatus.className = score === set.items.length ? 'status correct' : 'status incorrect';
+  matchStatus.innerText = `Score: ${score} / ${items.length} Correct`;
+  matchStatus.className = score === items.length ? 'status correct' : 'status incorrect';
 
-  // Render Bilingual Explanations for each item
-  matchExplanationsList.innerHTML = set.items.map((item, idx) => {
-    const matchedOpt = set.columnB.find(opt => opt.key === item.answerKey);
+  matchExplanationsList.innerHTML = items.map((item, idx) => {
+    const matchedOpt = (set.columnB || []).find(opt => opt.key === item.answerKey);
     return `
       <div class="match-explain-item">
-        <div><span class="pair-badge">${idx + 1} → ${item.answerKey}:</span> ${item.stem} <strong>${matchedOpt.text}</strong></div>
-        <div style="margin-top: 3px; color: #94a3b8;"><strong>EN:</strong> ${item.explanationEn}</div>
-        <div class="np-text"><strong>नेपाली:</strong> ${item.explanationNp}</div>
+        <div><span class="pair-badge">${idx + 1} → ${item.answerKey}:</span> ${item.stem} <strong>${matchedOpt ? matchedOpt.text : ''}</strong></div>
+        <div style="margin-top: 3px; color: #94a3b8;"><strong>EN:</strong> ${item.explanationEn || ''}</div>
+        <div class="np-text"><strong>नेपाली:</strong> ${item.explanationNp || ''}</div>
       </div>
     `;
   }).join('');
@@ -258,22 +280,26 @@ subTabBtns.forEach(btn => {
 
 // Standard Exercise Navigation
 prevExBtn.addEventListener('click', () => {
+  if (filteredExercises.length === 0) return;
   currentExIndex = (currentExIndex - 1 + filteredExercises.length) % filteredExercises.length;
   loadExercise(currentExIndex);
 });
 
 nextExBtn.addEventListener('click', () => {
+  if (filteredExercises.length === 0) return;
   currentExIndex = (currentExIndex + 1) % filteredExercises.length;
   loadExercise(currentExIndex);
 });
 
 // Matching Set Navigation
 prevMatchBtn.addEventListener('click', () => {
+  if (matchingSetsData.length === 0) return;
   currentMatchIndex = (currentMatchIndex - 1 + matchingSetsData.length) % matchingSetsData.length;
   loadMatchingSet(currentMatchIndex);
 });
 
 nextMatchBtn.addEventListener('click', () => {
+  if (matchingSetsData.length === 0) return;
   currentMatchIndex = (currentMatchIndex + 1) % matchingSetsData.length;
   loadMatchingSet(currentMatchIndex);
 });
