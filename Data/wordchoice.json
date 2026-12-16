@@ -1,0 +1,227 @@
+[
+  {
+    "type": "Exam Question 1(a): Adjective vs. Adverb",
+    "prompt": "The ______ garden is full of colorful flowers.",
+    "hint": "Describes the noun 'garden'.",
+    "options": ["beautiful", "beautifully"],
+    "answer": "beautiful",
+    "explanationEn": "'beautiful' is an adjective used to modify the noun 'garden'. ('beautifully' is an adverb used to modify verbs).",
+    "explanationNp": "'garden' नाम (Noun) भएकाले यसको विशेषता बुझाउन विशेषण (Adjective) 'beautiful' प्रयोग हुन्छ।"
+  },
+  {
+    "type": "Exam Question 1(b): Adjective vs. Adverb",
+    "prompt": "He completed the homework ______ before the class started.",
+    "hint": "Describes how he 'completed' the action.",
+    "options": ["quick", "quickly"],
+    "answer": "quickly",
+    "explanationEn": "'quickly' is an adverb modifying the verb 'completed', showing how the action was performed.",
+    "explanationNp": "काम कसरी गरियो ('completed' क्रियाको विशेषता) बुझाउन क्रियाविशेषण (Adverb) 'quickly' प्रयोग हुन्छ।"
+  },
+  {
+    "type": "Exam Question 1(c): Conjunctions",
+    "prompt": "I stayed at home ______ I was feeling sick.",
+    "hint": "Introduces the reason for staying at home.",
+    "options": ["because", "and"],
+    "answer": "because",
+    "explanationEn": "'because' is a subordinating conjunction used to show cause or reason.",
+    "explanationNp": "घरमै बस्नुको कारण (Reason) देखाउन 'because' (किनभने) प्रयोग हुन्छ।"
+  },
+  {
+    "type": "Exam Question 1(d): Conjunctions",
+    "prompt": "I like tea ______ I don't like coffee.",
+    "hint": "Connects two contrasting ideas in the middle of a sentence.",
+    "options": ["but", "although"],
+    "answer": "but",
+    "explanationEn": "'but' is a coordinating conjunction placed between two contrasting clauses. ('Although' usually starts a dependent clause).",
+    "explanationNp": "दुई विपरीत कुराहरू बीचमा जोड्न 'but' (तर) को प्रयोग गरिन्छ।"
+  },
+  {
+    "type": "Exam Question 1(e): Tense & Habitual Action",
+    "prompt": "He ______ to the library every Saturday.",
+    "hint": "'every Saturday' indicates a regular habit with a singular subject 'He'.",
+    "options": ["go", "goes", "went"],
+    "answer": "goes",
+    "explanationEn": "Simple Present tense ('goes') is used for repeated habits ('every Saturday') with third-person singular subjects ('He').",
+    "explanationNp": "'every Saturday' ले नियमित बानी बुझाउने र कर्ता 'He' एकवचन भएकाले Simple Present मा 'goes' लाग्छ।"
+  },
+  {
+    "type": "Exam Question 1(f): Reported Speech & Past Continuous",
+    "prompt": "He said that he ______ reading a book the day before yesterday.",
+    "hint": "Past time marker ('the day before yesterday') after reporting verb 'said'.",
+    "options": ["is", "was", "will be"],
+    "answer": "was",
+    "explanationEn": "Since the reporting verb ('said') and time expression ('the day before yesterday') are in the past, past continuous ('was reading') is required.",
+    "explanationNp": "वाक्य भूतकालमा ('said' र 'the day before yesterday') भएकाले 'was' को प्रयोग हुन्छ।"
+  },
+  {
+    "type": "Exam Question 1(g): Pronouns",
+    "prompt": "She likes apples, and he also likes ______.",
+    "hint": "Avoid repeating the plural noun 'apples' by using an object pronoun.",
+    "options": ["apples", "them", "apple"],
+    "answer": "them",
+    "explanationEn": "'them' is the plural object pronoun referring back to 'apples' to avoid awkward repetition.",
+    "explanationNp": "अगाडि आइसकेको बहुवचन नाम 'apples' लाई दोहोरिन नदिन सर्वनाम (Pronoun) 'them' प्रयोग गरिन्छ।"
+  },
+  {
+    "type": "Practice 1: Adjective vs. Adverb",
+    "prompt": "She sings very ______ during the morning assembly.",
+    "hint": "Modifies the verb 'sings'.",
+    "options": ["sweet", "sweetly"],
+    "answer": "sweetly",
+    "explanationEn": "'sweetly' is an adverb describing how she sings.",
+    "explanationNp": "गाउने काम ('sings') कस्तो छ भनी बुझाउन Adverb 'sweetly' लाग्छ।"
+  },
+  {
+    "type": "Practice 2: Adjective vs. Adverb",
+    "prompt": "The teacher gave us a very ______ question in the exam.",
+    "hint": "Modifies the noun 'question'.",
+    "options": ["easy", "easily"],
+    "answer": "easy",
+    "explanationEn": "'easy' is an adjective describing the noun 'question'.",
+    "explanationNp": "'question' नाम (Noun) भएकाले विशेषण 'easy' प्रयोग हुन्छ।"
+  },
+  {
+    "type": "Practice 3: Conjunctions",
+    "prompt": "______ it was raining heavily, they continued playing football.",
+    "hint": "Starts a clause showing unexpected contrast.",
+    "options": ["Although", "Because", "So"],
+    "answer": "Although",
+    "explanationEn": "'Although' introduces a concession/contrast at the beginning of a clause.",
+    "explanationNp": "भारी वर्षा भए तापनि (विपरीत अवस्था) भन्ने अर्थ दिन वाक्यको सुरुमा 'Although' लाग्छ।"
+  },
+  {
+    "type": "Practice 4: Conjunctions",
+    "prompt": "Work hard ______ you will fail the final examination.",
+    "hint": "Shows a negative alternative or warning.",
+    "options": ["or", "and", "because"],
+    "answer": "or",
+    "explanationEn": "'or' (meaning 'otherwise') introduces the negative consequence of not working hard.",
+    "explanationNp": "'नत्रभने' भन्ने चेतावनीयुक्त अर्थ दिन 'or' प्रयोग हुन्छ।"
+  },
+  {
+    "type": "Practice 5: Tense & Time Markers",
+    "prompt": "The sun ______ in the east and sets in the west.",
+    "hint": "Universal truth.",
+    "options": ["rise", "rises", "rose"],
+    "answer": "rises",
+    "explanationEn": "Universal truths always take Simple Present tense ('rises' for singular 'The sun').",
+    "explanationNp": "विश्वव्यापी सत्य (Universal truth) मा सधैँ Simple Present ('rises') प्रयोग हुन्छ।"
+  },
+  {
+    "type": "Practice 6: Tense & Past Action",
+    "prompt": "They ______ Pokhara last winter with their classmates.",
+    "hint": "'last winter' marks a finished past event.",
+    "options": ["visit", "visits", "visited"],
+    "answer": "visited",
+    "explanationEn": "'last winter' specifies a completed time in the past, requiring Simple Past ('visited').",
+    "explanationNp": "'last winter' ले बितिसकेको समय जनाउने भएकाले Simple Past ('visited') लाग्छ।"
+  },
+  {
+    "type": "Practice 7: Tense & Ongoing Action",
+    "prompt": "Look! The children ______ in the school playground right now.",
+    "hint": "'Look!' and 'right now' show an action happening at this moment.",
+    "options": ["play", "are playing", "played"],
+    "answer": "are playing",
+    "explanationEn": "Actions happening at the moment of speaking take Present Continuous ('are playing').",
+    "explanationNp": "अहिले भर्खरै भइरहेको काम ('Look!', 'right now') देखाउन Present Continuous ('are playing') लाग्छ।"
+  },
+  {
+    "type": "Practice 8: Subject-Verb Agreement",
+    "prompt": "Neither Sita nor her friends ______ present at the seminar yesterday.",
+    "hint": "Verb agrees with the closer subject ('her friends').",
+    "options": ["was", "were", "are"],
+    "answer": "were",
+    "explanationEn": "With 'neither...nor', the verb agrees with the nearer plural subject ('her friends'), and 'yesterday' sets past tense ('were').",
+    "explanationNp": "'Neither...nor' मा नजिकको बहुवचन कर्ता ('her friends') र भूतकाल ('yesterday') अनुसार 'were' प्रयोग हुन्छ।"
+  },
+  {
+    "type": "Practice 9: Subject-Verb Agreement",
+    "prompt": "Each of the students ______ submitted the assignment on time.",
+    "hint": "'Each' is singular.",
+    "options": ["has", "have", "are"],
+    "answer": "has",
+    "explanationEn": "'Each' is always grammatically singular and takes a singular verb ('has').",
+    "explanationNp": "'Each' ले एकवचन बुझाउने हुनाले एकवचन क्रिया 'has' प्रयोग हुन्छ।"
+  },
+  {
+    "type": "Practice 10: Pronouns",
+    "prompt": "Ramesh bought a new bicycle, and he rides ______ to college every day.",
+    "hint": "Singular object pronoun referring to 'a new bicycle'.",
+    "options": ["it", "them", "him"],
+    "answer": "it",
+    "explanationEn": "'it' replaces the singular non-living noun 'a new bicycle'.",
+    "explanationNp": "निर्जीव एकवचन नाम 'bicycle' को सट्टामा 'it' सर्वनाम प्रयोग हुन्छ।"
+  },
+  {
+    "type": "Practice 11: Prepositions of Time",
+    "prompt": "Our college opens ______ 10:00 AM every morning.",
+    "hint": "Exact clock time.",
+    "options": ["at", "on", "in"],
+    "answer": "at",
+    "explanationEn": "'at' is used before exact clock times.",
+    "explanationNp": "निश्चित घडीको समय (10:00 AM) अगाडि 'at' प्रयोग गरिन्छ।"
+  },
+  {
+    "type": "Practice 12: Prepositions of Time",
+    "prompt": "We celebrate Democracy Day ______ Falgun 7.",
+    "hint": "Specific calendar date.",
+    "options": ["in", "on", "at"],
+    "answer": "on",
+    "explanationEn": "'on' is used before specific dates and days of the week.",
+    "explanationNp": "निश्चित मिति र बारको अगाडि 'on' प्रयोग हुन्छ।"
+  },
+  {
+    "type": "Practice 13: Conditionals",
+    "prompt": "If it rains tomorrow, we ______ the picnic.",
+    "hint": "First conditional (If + Simple Present, will + V1).",
+    "options": ["cancel", "will cancel", "would cancel"],
+    "answer": "will cancel",
+    "explanationEn": "First conditional uses 'will + base verb' for real future possibilities.",
+    "explanationNp": "First Conditional मा भविष्यको सम्भावना देखाउन 'will cancel' प्रयोग गरिन्छ।"
+  },
+  {
+    "type": "Practice 14: Conditionals",
+    "prompt": "If I were a bird, I ______ across the Himalayas.",
+    "hint": "Second conditional (unreal present wish).",
+    "options": ["will fly", "would fly", "flew"],
+    "answer": "would fly",
+    "explanationEn": "Unreal/hypothetical present conditions ('If I were...') take 'would + V1'.",
+    "explanationNp": "काल्पनिक अवस्था ('If I were...') मा 'would + V1' ('would fly') प्रयोग हुन्छ।"
+  },
+  {
+    "type": "Practice 15: Reported Speech",
+    "prompt": "She told me that she ______ busy the next day.",
+    "hint": "Future-in-the-past after 'told'.",
+    "options": ["will be", "would be", "is"],
+    "answer": "would be",
+    "explanationEn": "In indirect speech after a past reporting verb ('told'), 'will' shifts to 'would'.",
+    "explanationNp": "Indirect Speech मा 'told' भूतकालमा भएकाले 'will be' परिवर्तन भएर 'would be' बन्छ।"
+  },
+  {
+    "type": "Practice 16: Quantifiers",
+    "prompt": "How ______ water is left in the bottle?",
+    "hint": "'water' is an uncountable noun.",
+    "options": ["many", "much", "few"],
+    "answer": "much",
+    "explanationEn": "'much' is used with uncountable nouns like 'water', whereas 'many' and 'few' are for countable nouns.",
+    "explanationNp": "'water' गन्न नसकिने नाम (Uncountable noun) भएकाले 'much' प्रयोग हुन्छ।"
+  },
+  {
+    "type": "Practice 17: Infinitive vs. Gerund",
+    "prompt": "She enjoys ______ Nepali folk songs in her free time.",
+    "hint": "The verb 'enjoy' is always followed by an -ing form.",
+    "options": ["sing", "to sing", "singing"],
+    "answer": "singing",
+    "explanationEn": "'enjoy' takes a gerund (-ing form) rather than an infinitive.",
+    "explanationNp": "'enjoy' क्रियापछि सधैँ क्रियाको -ing रूप (Gerund: 'singing') प्रयोग हुन्छ।"
+  },
+  {
+    "type": "Practice 18: Adjective Degree",
+    "prompt": "Pokhara is ______ than Biratnagar in winter.",
+    "hint": "Comparison between two cities using 'than'.",
+    "options": ["cold", "colder", "coldest"],
+    "answer": "colder",
+    "explanationEn": "Comparing two items with 'than' requires the comparative degree ('colder').",
+    "explanationNp": "'than' प्रयोग गरी दुई सहरबीच तुलना गर्दा Comparative degree ('colder') लाग्छ।"
+  }
+]
