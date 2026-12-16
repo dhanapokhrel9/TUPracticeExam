@@ -4,6 +4,7 @@
   --accent: #38bdf8;
   --accent-soft: rgba(56, 189, 248, 0.12);
   --success: #10b981;
+  --error: #ef4444;
   --text-primary: #f8fafc;
   --text-secondary: #94a3b8;
   --border: #243049;
@@ -61,7 +62,7 @@ body {
   color: var(--text-secondary);
 }
 
-/* Tab Navigation */
+/* Primary Tab Navigation */
 .tab-nav {
   display: flex;
   background: var(--card-bg);
@@ -91,6 +92,33 @@ body {
   color: #000;
 }
 
+/* Exercise Category Sub-Tabs */
+.sub-tab-nav {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 10px;
+  overflow-x: auto;
+  padding-bottom: 2px;
+}
+.sub-tab-btn {
+  flex: 1;
+  white-space: nowrap;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--card-bg);
+  color: var(--text-secondary);
+  font-size: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.sub-tab-btn.active {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
 /* Tab Content Areas */
 .tab-content {
   display: none;
@@ -106,8 +134,11 @@ body {
   overflow-y: auto;
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 12px;
   padding-right: 2px;
+}
+.content-scroll.hidden {
+  display: none;
 }
 
 /* Concept Cards */
@@ -145,15 +176,6 @@ body {
   border-top: 1px dashed var(--border);
   padding-top: 8px;
   color: #cbd5e1;
-}
-.formula {
-  background: #0f172a;
-  padding: 6px 10px;
-  border-radius: 6px;
-  font-family: monospace;
-  font-size: 0.8rem;
-  color: #e2e8f0;
-  margin: 4px 0;
 }
 
 /* Exercise Cards */
@@ -212,6 +234,99 @@ textarea:focus {
   font-weight: 700;
   cursor: pointer;
 }
+
+/* Matching Exercise Specific Styles */
+.match-instruction {
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+  line-height: 1.4;
+}
+.column-b-box {
+  background: #0d1322;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.column-b-title {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 2px;
+}
+.col-b-item {
+  font-size: 0.82rem;
+  color: #e2e8f0;
+  line-height: 1.35;
+}
+.col-b-item strong {
+  color: var(--accent);
+  margin-right: 4px;
+}
+.matching-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.match-row {
+  background: #0d1322;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: border-color 0.2s ease;
+}
+.match-row.row-correct {
+  border-color: var(--success);
+}
+.match-row.row-incorrect {
+  border-color: var(--error);
+}
+.match-stem {
+  font-size: 0.85rem;
+  line-height: 1.35;
+  color: var(--text-primary);
+}
+.match-select {
+  width: 100%;
+  background: var(--card-bg);
+  color: var(--text-primary);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-size: 0.82rem;
+  outline: none;
+}
+.match-select:focus {
+  border-color: var(--accent);
+}
+.match-explain-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 4px;
+}
+.match-explain-item {
+  border-top: 1px dashed var(--border);
+  padding-top: 8px;
+  font-size: 0.8rem;
+  line-height: 1.4;
+}
+.match-explain-item .pair-badge {
+  font-weight: 700;
+  color: var(--accent);
+}
+.match-explain-item .np-text {
+  color: #cbd5e1;
+  margin-top: 3px;
+}
+
+/* Feedback Box */
 .feedback-box {
   background: #0d1322;
   border: 1px solid var(--border);
@@ -229,15 +344,16 @@ textarea:focus {
   font-weight: 700;
 }
 .status.correct { color: var(--success); }
-.status.incorrect { color: #ef4444; }
+.status.incorrect { color: var(--error); }
 .correct-ans { font-weight: 600; color: #f1f5f9; }
-.explanation { color: var(--text-secondary); font-size: 0.8rem; }
+.explanation { color: var(--text-secondary); font-size: 0.8rem; white-space: pre-line; }
 
 /* Navigation Buttons */
 .nav-controls {
   display: flex;
   gap: 10px;
   margin-top: auto;
+  padding-bottom: 4px;
 }
 .nav-controls button {
   flex: 1;
