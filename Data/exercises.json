@@ -9,75 +9,75 @@
   },
   {
     "type": "Question 1: Article Exercise",
-    "prompt": "While traveling through the valley, we crossed a bridge over ______ river.",
+    "prompt": "While traveling through the valley, we crossed ______ bridge over the river.",
     "hint": "Singular countable noun mentioned for the first time.",
     "answer": "a",
-    "explanationEn": "'a' is used before 'river' because it starts with a consonant sound (/r/) and is mentioned for the first time in a general sense.",
-    "explanationNp": "'river' व्यञ्जन ध्वनि (Consonant Sound) बाट सुरु भएको र पहिलो पटक आएकाले 'a' प्रयोग हुन्छ।"
+    "explanationEn": "'a' is used before 'bridge' because it starts with a consonant sound (/b/) and refers to a bridge mentioned for the first time.",
+    "explanationNp": "'bridge' व्यञ्जन ध्वनि (Consonant Sound) बाट सुरु भएको र पहिलो पटक आएकाले 'a' प्रयोग हुन्छ।"
   },
   {
     "type": "Question 1: Article Exercise",
-    "prompt": "As the train sped down the track, ______ driver noticed a strange figure ahead.",
-    "hint": "Refers to the specific driver operating the train in context.",
+    "prompt": "______ driver of the school bus stopped safely at the traffic light.",
+    "hint": "Specific driver identified by the phrase 'of the school bus'.",
     "answer": "the",
-    "explanationEn": "'the' is used because it refers to the specific driver operating the train mentioned in the sentence context.",
-    "explanationNp": "वाक्यको सन्दर्भले तोकेको चालक (driver) भएकाले 'the' प्रयोग हुन्छ।"
+    "explanationEn": "'the' is used because 'of the school bus' specifies which driver is being referred to.",
+    "explanationNp": "'of the school bus' ले खास चालकलाई तोकेको हुनाले 'the' प्रयोग हुन्छ।"
   },
   {
     "type": "Question 1: Article Exercise",
-    "prompt": "Looking through the fog, the driver saw ______ strange figure standing ahead on the track.",
-    "hint": "Unknown or unspecified figure introduced for the first time.",
+    "prompt": "In the early morning mist, she noticed ______ strange shadow near the gate.",
+    "hint": "Unspecified singular countable noun introduced for the first time.",
     "answer": "a",
-    "explanationEn": "'a' is used because 'strange' starts with a consonant sound (/str/) and introduces an unspecified entity for the first time.",
+    "explanationEn": "'a' is used because 'strange' begins with a consonant sound (/str/) and introduces a shadow not previously mentioned.",
     "explanationNp": "'strange' व्यञ्जन ध्वनिबाट सुरु हुने र पहिलो पटक आएकाले 'a' प्रयोग हुन्छ।"
   },
   {
     "type": "Question 1: Article Exercise",
-    "prompt": "When the conductor pulled the emergency lever, the noise of ______ brakes was terrible.",
-    "hint": "Refers to the specific brakes of the train being discussed.",
+    "prompt": "The mechanic checked ______ brakes of the car before the long trip.",
+    "hint": "Specific brakes belonging to the car mentioned in the sentence.",
     "answer": "the",
-    "explanationEn": "'the' is used to specify the particular brakes of the train in this scenario.",
-    "explanationNp": "तोकिएको रेलको ब्रेक भएकाले निश्चित रूपमा 'the' प्रयोग हुन्छ।"
+    "explanationEn": "'the' is used because the sentence specifies the brakes of that particular car.",
+    "explanationNp": "उक्त कारका तोकिएका ब्रेक (brakes) को कुरा भएकाले 'the' प्रयोग हुन्छ।"
   },
   {
     "type": "Question 1: Article Exercise",
-    "prompt": "Before leaving the room, he took his ______ lamp and walked out into the dark.",
-    "hint": "Look at the possessive pronoun 'his' before the blank.",
+    "prompt": "Before leaving the house, he picked up his ______ umbrella and stepped outside.",
+    "hint": "Look at the possessive determiner 'his' right before the blank.",
     "answer": "-",
-    "explanationEn": "No article (-) is used directly after possessive pronouns like 'his', 'her', or 'my'.",
-    "explanationNp": "Possessive pronoun ('his', 'my', 'her') पछि तुरुन्तै कुनै Article (-) प्रयोग हुँदैन।"
+    "explanationEn": "No article (-) is used directly after possessive determiners such as 'his', 'her', or 'my'.",
+    "explanationNp": "Possessive determiner ('his', 'my', 'her') पछि तुरुन्तै कुनै Article (-) प्रयोग हुँदैन।"
   },
   {
     "type": "Question 1: Article Exercise",
-    "prompt": "He walked ______ few steps along the path to inspect the damage.",
-    "hint": "Set phrase indicating a small number.",
+    "prompt": "We spent ______ few days in Pokhara during our winter vacation.",
+    "hint": "Set phrase meaning a small number of days.",
     "answer": "a",
-    "explanationEn": "'a few' is a fixed expression meaning a small number of items.",
-    "explanationNp": "'a few' एउटा निश्चित वाक्यांश (Phrase) हो जसको अर्थ 'केही' हुन्छ।"
+    "explanationEn": "'a few' is a fixed phrase meaning a small number of countable items or days.",
+    "explanationNp": "'a few' एउटा निश्चित वाक्यांश हो जसको अर्थ 'केही' हुन्छ।"
   },
   {
     "type": "Question 1: Article Exercise",
-    "prompt": "She didn't recognize ______ boy in the blue shirt standing near the gate.",
-    "hint": "Specific boy modified by the phrase 'in the blue shirt'.",
+    "prompt": "Can you point out ______ girl wearing a red jacket in the front row?",
+    "hint": "Specific girl defined by 'wearing a red jacket in the front row'.",
     "answer": "the",
-    "explanationEn": "'the' is used because 'in the blue shirt' specifies exactly which boy is being identified.",
-    "explanationNp": "नीलो सर्ट लगाएको खास केटा (specific boy) को कुरा भएकाले 'the' प्रयोग हुन्छ।"
+    "explanationEn": "'the' is used because the descriptive phrase identifies one specific person.",
+    "explanationNp": "रातो ज्याकेट लगाएकी खास केटीलाई तोकिएकाले 'the' प्रयोग हुन्छ।"
   },
   {
     "type": "Question 1: Article Exercise",
     "prompt": "Hari is ______ honest boy who always tells the truth.",
     "hint": "Pay attention to the initial sound of 'honest'.",
     "answer": "an",
-    "explanationEn": "'an' is used because 'honest' starts with a silent 'h' and a vowel sound (/ɒ/).",
-    "explanationNp": "'honest' को पहिलो अक्षर 'h' भए पनि स्वर ध्वनि (Vowel Sound - 'अ') बाट उच्चारण हुने भएकाले 'an' लाग्छ।"
+    "explanationEn": "'an' is used because 'honest' starts with a silent 'h' and a vowel sound.",
+    "explanationNp": "'honest' को पहिलो अक्षर 'h' भए पनि स्वर ध्वनि (Vowel Sound) बाट उच्चारण हुने भएकाले 'an' लाग्छ।"
   },
   {
     "type": "Question 1: Article Exercise",
-    "prompt": "His father works as ______ University professor.",
-    "hint": "Pay attention to the initial sound of 'University'.",
+    "prompt": "His father works as ______ university professor in Kathmandu.",
+    "hint": "Pay attention to the initial sound of 'university'.",
     "answer": "a",
-    "explanationEn": "'a' is used because 'University' starts with a consonant sound (/juː/).",
-    "explanationNp": "'University' अक्षर 'U' बाट सुरु भए पनि व्यञ्जन ध्वनि ('यु') आउने भएकाले 'a' प्रयोग हुन्छ।"
+    "explanationEn": "'a' is used because 'university' starts with a consonant sound (/juː/).",
+    "explanationNp": "'university' अक्षर 'u' बाट सुरु भए पनि व्यञ्जन ध्वनि ('यु') आउने भएकाले 'a' प्रयोग हुन्छ।"
   },
   {
     "type": "Question 1: Article Exercise",
@@ -89,11 +89,11 @@
   },
   {
     "type": "Question 1: Article Exercise",
-    "prompt": "She will return in ______ hour after completing her meeting.",
+    "prompt": "She will return in ______ hour after finishing her class.",
     "hint": "Silent letter rule.",
     "answer": "an",
-    "explanationEn": "'an' is used because 'hour' has a silent 'h' and begins with a vowel sound (/aʊər/).",
-    "explanationNp": "'hour' मा 'h' Silent रहने हुनाले स्वर ध्वनि ('आ') बाट सुरु हुन्छ, त्यसैले 'an' प्रयोग गरिन्छ।"
+    "explanationEn": "'an' is used because 'hour' has a silent 'h' and begins with a vowel sound.",
+    "explanationNp": "'hour' मा 'h' silent रहने हुनाले स्वर ध्वनि बाट सुरु हुन्छ, त्यसैले 'an' प्रयोग गरिन्छ।"
   },
   {
     "type": "Question 1: Article Exercise",
@@ -108,16 +108,16 @@
     "prompt": "Mount Everest is ______ highest peak in the world.",
     "hint": "Superlative degree adjective 'highest'.",
     "answer": "the",
-    "explanationEn": "'the' is always used before superlative adjectives (e.g., highest, tallest, best).",
-    "explanationNp": "Superlative degree ('highest', 'best') को अगाडि सधैँ 'the' प्रयोग हुन्छ।"
+    "explanationEn": "'the' is used before superlative adjectives (such as highest, tallest, best).",
+    "explanationNp": "Superlative degree ('highest', 'best') को अगाडि 'the' प्रयोग हुन्छ।"
   },
   {
     "type": "Question 1: Article Exercise",
-    "prompt": "He plays ______ guitar very well during music sessions.",
+    "prompt": "He plays ______ guitar very well during music practice.",
     "hint": "Musical instrument rule.",
     "answer": "the",
     "explanationEn": "'the' is used before the names of musical instruments when referring to playing them.",
-    "explanationNp": "बाजा (Musical Instruments) बजाउने कुरा गर्दा अगाडि 'the' प्रयोग गरिन्छ।"
+    "explanationNp": "बाजा (musical instruments) बजाउने कुरा गर्दा अगाडि 'the' प्रयोग गरिन्छ।"
   },
   {
     "type": "Question 1: Article Exercise",
@@ -129,7 +129,7 @@
   },
   {
     "type": "Question 1: Article Exercise",
-    "prompt": "He bought ______ M.A. degree form yesterday.",
+    "prompt": "He submitted ______ M.A. application form yesterday.",
     "hint": "Abbreviation starting with a vowel sound.",
     "answer": "an",
     "explanationEn": "'an' is used because the abbreviation 'M.A.' starts with a vowel sound (/ɛm/).",
@@ -137,7 +137,7 @@
   },
   {
     "type": "Question 1: Article Exercise",
-    "prompt": "My uncle works as ______ S.P. in Nepal Police.",
+    "prompt": "My uncle works as ______ S.P. in the police force.",
     "hint": "Abbreviation sound check.",
     "answer": "an",
     "explanationEn": "'an' is used because 'S.P.' starts with a vowel sound (/ɛs/).",
@@ -153,23 +153,23 @@
   },
   {
     "type": "Question 1: Article Exercise",
-    "prompt": "______ water in this glass is dirty.",
+    "prompt": "______ water in this glass is not safe to drink.",
     "hint": "Uncountable noun made specific by location ('in this glass').",
     "answer": "the",
-    "explanationEn": "'the' is used with uncountable nouns when they are specified or limited to a particular container or location.",
-    "explanationNp": "यस गिलासको तोकिएको पानी (specific water) को कुरा भएकाले 'the' प्रयोग हुन्छ।"
+    "explanationEn": "'the' is used with uncountable nouns when they are specified or limited to a particular container or place.",
+    "explanationNp": "यस गिलासको तोकिएको पानीको कुरा भएकाले 'the' प्रयोग हुन्छ।"
   },
   {
     "type": "Question 1: Article Exercise",
-    "prompt": "I like ______ milk for breakfast every morning.",
+    "prompt": "I drink ______ milk for breakfast every morning.",
     "hint": "General uncountable noun.",
     "answer": "-",
     "explanationEn": "No article (-) is used before uncountable nouns used in a general sense.",
-    "explanationNp": "साधारण अर्थमा Uncountable Noun (दूध, चिया) को कुरा गर्दा कुनै Article (-) लाग्दैन।"
+    "explanationNp": "साधारण अर्थमा Uncountable Noun को कुरा गर्दा कुनै Article (-) लाग्दैन।"
   },
   {
     "type": "Question 1: Article Exercise",
-    "prompt": "Yesterday I saw ______ European tourist near Swayambhu.",
+    "prompt": "Yesterday I met ______ European tourist near Swayambhu.",
     "hint": "Initial sound of 'European'.",
     "answer": "a",
     "explanationEn": "'a' is used because 'European' starts with a consonant sound (/jʊərəˈpiːən/).",
@@ -177,7 +177,7 @@
   },
   {
     "type": "Question 1: Article Exercise",
-    "prompt": "He gave me ______ one-rupee note.",
+    "prompt": "The shopkeeper gave me ______ one-hundred-rupee note.",
     "hint": "Initial sound of 'one'.",
     "answer": "a",
     "explanationEn": "'a' is used because 'one' starts with a consonant sound (/wʌn/).",
@@ -185,7 +185,7 @@
   },
   {
     "type": "Question 1: Article Exercise",
-    "prompt": "______ Kathmandu is the capital of Nepal.",
+    "prompt": "______ Kathmandu is the capital city of Nepal.",
     "hint": "Proper noun / name of a city.",
     "answer": "-",
     "explanationEn": "No article (-) is used before proper names of cities, countries, or people.",
@@ -197,35 +197,35 @@
     "hint": "Religious scriptures and holy books.",
     "answer": "the",
     "explanationEn": "'the' is used before names of holy religious books.",
-    "explanationNp": "धार्मिक ग्रन्थहरू (जस्तै: Gita, Bible, Quran) को नाम अगाडि 'the' प्रयोग हुन्छ।"
+    "explanationNp": "धार्मिक ग्रन्थहरूको नाम अगाडि 'the' प्रयोग गरिन्छ।"
   },
   {
     "type": "Question 1: Article Exercise",
-    "prompt": "______ rich should help the poor in times of difficulty.",
+    "prompt": "______ rich should support the poor during hard times.",
     "hint": "Adjective used as a noun group.",
     "answer": "The",
-    "explanationEn": "'The' placed before an adjective converts it into a plural noun representing the entire group.",
-    "explanationNp": "'The rich' ले संसारभरिका सबै धनी मानिसहरूको समूहलाई बुझाउँछ।"
+    "explanationEn": "'The' placed before an adjective converts it into a noun representing the entire group.",
+    "explanationNp": "'The rich' ले धनी मानिसहरूको समूहलाई बुझाउँछ।"
   },
   {
     "type": "Question 1: Article Exercise",
     "prompt": "He is ______ taller of the two brothers.",
     "hint": "Comparative degree used for selection between two.",
     "answer": "the",
-    "explanationEn": "'the' is used before a comparative adjective when pointing out selection between two options.",
+    "explanationEn": "'the' is used before a comparative adjective when selecting one out of two.",
     "explanationNp": "दुईजना बीच तुलना गरेर एकजना छान्दा Comparative degree अगाडि 'the' प्रयोग हुन्छ।"
   },
   {
     "type": "Question 1: Article Exercise",
-    "prompt": "______ English is spoken all over the world.",
+    "prompt": "______ English is spoken in many countries around the world.",
     "hint": "Language name without the word 'language'.",
     "answer": "-",
     "explanationEn": "No article (-) is used before language names unless followed by the word 'language'.",
-    "explanationNp": "भाषाको नाम (English, Nepali) को अगाडि Article (-) प्रयोग हुँदैन।"
+    "explanationNp": "भाषाको नामको अगाडि Article (-) प्रयोग हुँदैन।"
   },
   {
     "type": "Question 1: Article Exercise",
-    "prompt": "______ English language is widely spoken around the globe.",
+    "prompt": "______ English language has a large vocabulary.",
     "hint": "Language name followed explicitly by 'language'.",
     "answer": "The",
     "explanationEn": "'The' is used when the word 'language' explicitly follows a language name.",
@@ -241,7 +241,7 @@
   },
   {
     "type": "Question 1: Article Exercise",
-    "prompt": "The workman went to ______ church to repair the roof.",
+    "prompt": "A carpenter went to ______ church to repair the wooden pews.",
     "hint": "Secondary/other purpose of visiting a building.",
     "answer": "the",
     "explanationEn": "'the' is used when visiting a building like a church or school for a purpose other than its primary function.",
@@ -249,7 +249,7 @@
   },
   {
     "type": "Question 1: Article Exercise",
-    "prompt": "What ______ beautiful flower this is!",
+    "prompt": "What ______ colorful bird is sitting on that branch!",
     "hint": "Exclamatory sentence with singular countable noun.",
     "answer": "a",
     "explanationEn": "'a' is used in exclamatory structures starting with 'What' before singular countable nouns.",
@@ -622,13 +622,5 @@
     "answer": "He missed the bus because he was late",
     "explanationEn": "Main action (He missed the bus) + Reason (because he was late).",
     "explanationNp": "मुख्य परिणाम अगाडि र कारण 'because' पछि राखिन्छ।"
-  },
-  {
-    "type": "Question 3: Word Rearrangement",
-    "prompt": "Rearrange: necessary / it / to / computer skills / learn / is",
-    "hint": "Dummy subject formula: It is + adjective + to + V1.",
-    "answer": "It is necessary to learn computer skills",
-    "explanationEn": "Dummy Subject structure: It + is + adjective (necessary) + Infinitive (to learn...).",
-    "explanationNp": "'It is necessary...' बाट संरचना सुरु हुन्छ।" 
   }
 ]
