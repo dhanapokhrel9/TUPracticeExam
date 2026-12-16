@@ -1,0 +1,231 @@
+[
+  {
+    "id": "tu-2081-exam-q2",
+    "title": "TU 2081 Exam Paper (Exact Question 2)",
+    "columnB": [
+      { "key": "a", "text": "near each other." },
+      { "key": "b", "text": "by now." },
+      { "key": "c", "text": "among the best in the country." },
+      { "key": "d", "text": "through the night." },
+      { "key": "e", "text": "inside the house." },
+      { "key": "f", "text": "under my jacket." },
+      { "key": "g", "text": "apart from the wet weather." }
+    ],
+    "items": [
+      {
+        "stem": "It's already 11.30. The last bus may have left",
+        "answerKey": "b",
+        "explanationEn": "'by now' indicates an action expected to have happened up to the current moment.",
+        "explanationNp": "'by now' ले अहिलेसम्ममा गाडी छुटिसकेको हुनसक्छ भन्ने समय जनाउँछ।"
+      },
+      {
+        "stem": "Most of the time our cat stays",
+        "answerKey": "e",
+        "explanationEn": "'inside the house' logically completes where a domestic pet stays.",
+        "explanationNp": "'inside the house' ले बिरालो प्रायः घरभित्र बस्छ भन्ने स्थान जनाउँछ।"
+      },
+      {
+        "stem": "Hari's test result was",
+        "answerKey": "c",
+        "explanationEn": "'among the best in the country' describes high academic performance.",
+        "explanationNp": "'among the best in the country' ले देशकै उत्कृष्टमध्ये एक भन्ने अर्थ दिन्छ।"
+      },
+      {
+        "stem": "In order to finish my assignment, I had to work all",
+        "answerKey": "d",
+        "explanationEn": "'all through the night' expresses continuous duration throughout the night.",
+        "explanationNp": "'through the night' ले रातभरि निरन्तर काम गरेको जनाउँछ।"
+      },
+      {
+        "stem": "All their lives, Rabin and Rina have lived",
+        "answerKey": "a",
+        "explanationEn": "'near each other' describes geographic closeness.",
+        "explanationNp": "'near each other' ले जीवनभर एक-अर्काको नजिक बसेको जनाउँछ।"
+      },
+      {
+        "stem": "Can you pass me my keys? I think they're on the table,",
+        "answerKey": "f",
+        "explanationEn": "In the original exam set, 'under my jacket' specifies where on the table the keys are hidden.",
+        "explanationNp": "टेबलमा मेरो ज्याकेटमुनि (under my jacket) साँचो छ भन्ने अर्थ लाग्छ।"
+      },
+      {
+        "stem": "It was a perfect holiday,",
+        "answerKey": "g",
+        "explanationEn": "'apart from' means 'except for', introducing the only downside to an otherwise great holiday.",
+        "explanationNp": "'apart from the wet weather' को अर्थ 'वर्षाको मौसम बाहेक' छुट्टी एकदमै राम्रो रह्यो भन्ने हुन्छ।"
+      }
+    ]
+  },
+  {
+    "id": "matching-set-1",
+    "title": "Practice Set 1: Conditionals & Contrast",
+    "columnB": [
+      { "key": "a", "text": "unless you study hard for the finals." },
+      { "key": "b", "text": "right on the kitchen counter." },
+      { "key": "c", "text": "while she was reading a book." },
+      { "key": "d", "text": "if we had left home ten minutes earlier." },
+      { "key": "e", "text": "right on the living room sofa." }
+    ],
+    "items": [
+      {
+        "stem": "She was so exhausted after work that she fell asleep",
+        "answerKey": "e",
+        "explanationEn": "Cause-and-effect structure ('so... that') describing where she fell asleep.",
+        "explanationNp": "काम गरेर उनी यति थाकेकी थिइन् कि लिभिङ रुमको सोफामै निदाइन्।"
+      },
+      {
+        "stem": "We wouldn't have missed the flight",
+        "answerKey": "d",
+        "explanationEn": "Third conditional structure: 'wouldn't have + V3' pairs with 'if + past perfect'.",
+        "explanationNp": "यदि हामी दस मिनेट अगाडि घरबाट निस्किएको भए, उडान छुटाउने थिएनौं।"
+      },
+      {
+        "stem": "You won't pass the semester exam",
+        "answerKey": "a",
+        "explanationEn": "'unless' means 'if not', establishing a condition for passing.",
+        "explanationNp": "जबसम्म तिमी फाइनल परीक्षाको लागि कडा मेहनत गर्दैनौ, पास हुनेछैनौ।"
+      },
+      {
+        "stem": "I left my car keys",
+        "answerKey": "b",
+        "explanationEn": "Logical physical location inside a house where keys are placed.",
+        "explanationNp": "मैले मेरो गाडीको साँचो भान्छाको काउन्टरमै छोडेँ।"
+      },
+      {
+        "stem": "The telephone started ringing",
+        "answerKey": "c",
+        "explanationEn": "'while' connects a sudden past action with an ongoing background action.",
+        "explanationNp": "उनी किताब पढिरहेको बेला फोन बज्न थाल्यो।"
+      }
+    ]
+  },
+  {
+    "id": "matching-set-2",
+    "title": "Practice Set 2: Time & Subject Agreement",
+    "columnB": [
+      { "key": "a", "text": "until the manager arrived." },
+      { "key": "b", "text": "were present at the meeting." },
+      { "key": "c", "text": "rather than coffee in the morning." },
+      { "key": "d", "text": "the train had already departed." },
+      { "key": "e", "text": "that everyone thought he was a native speaker." }
+    ],
+    "items": [
+      {
+        "stem": "Neither the teacher nor the students",
+        "answerKey": "b",
+        "explanationEn": "With 'neither... nor', the verb agrees with the closer plural subject ('students' -> 'were').",
+        "explanationNp": "नजिकको कर्ता (students - बहुवचन) अनुसार क्रिया (were) प्रयोग हुन्छ।"
+      },
+      {
+        "stem": "She prefers drinking green tea",
+        "answerKey": "c",
+        "explanationEn": "'prefer' pairs with 'rather than' to compare two choices.",
+        "explanationNp": "उनले बिहान कफीको सट्टा ग्रिन टी पिउन रुचाउँछिन्।"
+      },
+      {
+        "stem": "The office remained closed",
+        "answerKey": "a",
+        "explanationEn": "'until' shows continuity up to a specific event.",
+        "explanationNp": "प्रबन्धक नआएसम्म कार्यालय बन्द नै रह्यो।"
+      },
+      {
+        "stem": "By the time we reached the station,",
+        "answerKey": "d",
+        "explanationEn": "'By the time' pairs simple past with a past perfect action that occurred earlier.",
+        "explanationNp": "हामी स्टेशन पुग्दा नपुग्दै ट्रेन छुटिसकेको थियो।"
+      },
+      {
+        "stem": "He spoke English so fluently",
+        "answerKey": "e",
+        "explanationEn": "'so + adverb + that' introduces the result of his fluency.",
+        "explanationNp": "उनले अंग्रेजी यति प्रवाहपूर्ण बोले कि सबैले उनलाई मूल भाषाई ठाने।"
+      }
+    ]
+  },
+  {
+    "id": "matching-set-3",
+    "title": "Practice Set 3: Inversion & Correlatives",
+    "columnB": [
+      { "key": "a", "text": "while the lights went out." },
+      { "key": "b", "text": "she would have scored an A." },
+      { "key": "c", "text": "that nobody could solve it." },
+      { "key": "d", "text": "than it started pouring with rain." },
+      { "key": "e", "text": "he managed to catch the bus." }
+    ],
+    "items": [
+      {
+        "stem": "If she had studied harder for the test,",
+        "answerKey": "b",
+        "explanationEn": "Third conditional: 'If + had + V3' matches with 'would have + V3'.",
+        "explanationNp": "यदि उनले परीक्षाको लागि अझै कडा मेहनत गरेकी भए, 'ए' ग्रेड ल्याउने थिइन्।"
+      },
+      {
+        "stem": "No sooner had we stepped outside",
+        "answerKey": "d",
+        "explanationEn": "'No sooner... had' always pairs with 'than' for immediate sequence.",
+        "explanationNp": "'No sooner' सँग सधैँ 'than' को जोडी हुन्छ: बाहिर निस्कन नपाउँदै पानी पर्न थाल्यो।"
+      },
+      {
+        "stem": "We were having dinner",
+        "answerKey": "a",
+        "explanationEn": "Connects an ongoing past action with a sudden interruption.",
+        "explanationNp": "हामी खाना खाँदै थियौं, त्यतिबेला बत्ती गयो।"
+      },
+      {
+        "stem": "The math problem was so difficult",
+        "answerKey": "c",
+        "explanationEn": "'so + adjective + that' shows extreme degree and its consequence.",
+        "explanationNp": "गणितको समस्या यति गाह्रो थियो कि कसैले पनि हल गर्न सकेन।"
+      },
+      {
+        "stem": "Despite being late,",
+        "answerKey": "e",
+        "explanationEn": "'Despite' introduces contrast before a positive outcome.",
+        "explanationNp": "ढिला भएको बाबजुद पनि, उसले बस समात्न सफल भयो।"
+      }
+    ]
+  },
+  {
+    "id": "matching-set-4",
+    "title": "Practice Set 4: Scarcely, Too...To & Inversion",
+    "columnB": [
+      { "key": "a", "text": "unless you give it back." },
+      { "key": "b", "text": "when the phone started ringing." },
+      { "key": "c", "text": "she speaks English." },
+      { "key": "d", "text": "I would have baked a cake." },
+      { "key": "e", "text": "to drive a heavy vehicle." }
+    ],
+    "items": [
+      {
+        "stem": "Scarcely had I reached the office",
+        "answerKey": "b",
+        "explanationEn": "'Scarcely' (and 'Hardly') pairs with 'when' to show immediate sequence.",
+        "explanationNp": "'Scarcely' सँग सधैँ 'when' प्रयोग हुन्छ: अफिस पुग्न नपाउँदै फोन बज्न थाल्यो।"
+      },
+      {
+        "stem": "She speaks French as well as",
+        "answerKey": "c",
+        "explanationEn": "'as well as' compares two equal skills.",
+        "explanationNp": "उनले अंग्रेजी जसरी बोल्छिन्, फ्रेन्च पनि त्यसरी नै राम्ररी बोल्छिन्।"
+      },
+      {
+        "stem": "I will never forgive you",
+        "answerKey": "a",
+        "explanationEn": "'unless' introduces a strict future condition.",
+        "explanationNp": "जबसम्म तिमी यो फिर्ता गर्दैनौ, म तिमीलाई कहिल्यै माफ गर्नेछैन।"
+      },
+      {
+        "stem": "Had I known you were coming,",
+        "answerKey": "d",
+        "explanationEn": "Inverted third conditional ('Had I known' = 'If I had known').",
+        "explanationNp": "यदि मलाई तिमी आउँदैछौ भन्ने थाहा भएको भए, म केक बनाउने थिएँ।"
+      },
+      {
+        "stem": "He is too young",
+        "answerKey": "e",
+        "explanationEn": "'too + adjective + to + V1' expresses excess preventing an action.",
+        "explanationNp": "उनी ठूलो गाडी चलाउनको लागि धेरै नै सानो छन्।"
+      }
+    ]
+  }
+]
