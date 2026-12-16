@@ -15,7 +15,7 @@
       <p>Grammar Concepts & Interactive Practice</p>
     </header>
 
-    <!-- Navigation Tabs -->
+    <!-- Primary Navigation Tabs -->
     <nav class="tab-nav">
       <button class="tab-btn active" id="tab-concepts-btn">Concepts</button>
       <button class="tab-btn" id="tab-exercises-btn">Exercises</button>
@@ -30,7 +30,15 @@
 
     <!-- TAB 2: EXERCISES -->
     <section class="tab-content" id="exercises-tab">
-      <div class="content-scroll">
+      <!-- Sub-navigation for Exercise Categories -->
+      <div class="sub-tab-nav">
+        <button class="sub-tab-btn active" data-category="articles">Article Exercises</button>
+        <button class="sub-tab-btn" data-category="matching">Matching Exercise</button>
+        <button class="sub-tab-btn" data-category="other">Grammar & Rearrange</button>
+      </div>
+
+      <!-- VIEW A: Standard Fill-in / Rearrange Exercises (Articles & Other) -->
+      <div class="content-scroll" id="standard-ex-view">
         <div class="exercise-header">
           <span id="ex-counter">Loading...</span>
         </div>
@@ -56,6 +64,36 @@
         <div class="nav-controls">
           <button id="prev-ex-btn">Previous</button>
           <button id="next-ex-btn">Next</button>
+        </div>
+      </div>
+
+      <!-- VIEW B: Interactive Column A & B Matching Sets -->
+      <div class="content-scroll hidden" id="matching-ex-view">
+        <div class="exercise-header">
+          <span id="match-counter">Set 1 of 1</span>
+        </div>
+
+        <div class="exercise-card">
+          <div class="ex-type" id="match-title">Question 2: Sentence Matching</div>
+          <p class="match-instruction">Match the sentence beginnings in <strong>Column A</strong> to the correct endings in <strong>Column B</strong>.</p>
+
+          <!-- Column B Reference Box -->
+          <div class="column-b-box" id="column-b-list"></div>
+
+          <!-- Column A Interactive Rows -->
+          <div class="matching-rows" id="matching-rows-container"></div>
+
+          <button class="action-btn" id="check-match-btn">Check Matches</button>
+
+          <div class="feedback-box hidden" id="match-feedback-box">
+            <div class="status" id="match-status"></div>
+            <div id="match-explanations-list" class="match-explain-list"></div>
+          </div>
+        </div>
+
+        <div class="nav-controls">
+          <button id="prev-match-btn">Previous Set</button>
+          <button id="next-match-btn">Next Set</button>
         </div>
       </div>
     </section>
