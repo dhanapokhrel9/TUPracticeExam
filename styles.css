@@ -32,7 +32,7 @@ body {
 
 .app-container {
   width: 100%;
-  max-width: 430px; /* Target iPhone 17 Pro Max width */
+  max-width: 430px;
   height: 92vh;
   display: flex;
   flex-direction: column;
@@ -98,12 +98,16 @@ body {
   gap: 6px;
   margin-bottom: 10px;
   overflow-x: auto;
+  scrollbar-width: none;
   padding-bottom: 2px;
 }
+.sub-tab-nav::-webkit-scrollbar {
+  display: none;
+}
 .sub-tab-btn {
-  flex: 1;
+  flex: 0 0 auto;
   white-space: nowrap;
-  padding: 8px 10px;
+  padding: 8px 12px;
   border-radius: 10px;
   border: 1px solid var(--border);
   background: var(--card-bg);
@@ -136,9 +140,6 @@ body {
   flex-direction: column;
   gap: 12px;
   padding-right: 2px;
-}
-.content-scroll.hidden {
-  display: none;
 }
 
 /* Concept Cards */
@@ -202,7 +203,7 @@ body {
 }
 .ex-prompt {
   font-size: 0.95rem;
-  line-height: 1.4;
+  line-height: 1.45;
   font-weight: 500;
 }
 .ex-hint {
@@ -233,6 +234,40 @@ textarea:focus {
   color: #000;
   font-weight: 700;
   cursor: pointer;
+}
+
+/* Word Choice Interactive Options */
+.wc-options-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.wc-option-btn {
+  width: 100%;
+  text-align: left;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: #0d1322;
+  color: var(--text-primary);
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+.wc-option-btn:hover {
+  border-color: var(--accent);
+}
+.wc-option-btn.opt-correct {
+  border-color: var(--success);
+  background: rgba(16, 185, 129, 0.14);
+  color: #6ee7b7;
+  font-weight: 700;
+}
+.wc-option-btn.opt-incorrect {
+  border-color: var(--error);
+  background: rgba(239, 68, 68, 0.14);
+  color: #fca5a5;
 }
 
 /* Matching Exercise Specific Styles */
@@ -337,9 +372,6 @@ textarea:focus {
   flex-direction: column;
   gap: 6px;
 }
-.feedback-box.hidden {
-  display: none;
-}
 .status {
   font-weight: 700;
 }
@@ -365,6 +397,7 @@ textarea:focus {
   font-weight: 600;
   cursor: pointer;
 }
+
 .hidden {
   display: none !important;
 }
