@@ -2,10 +2,12 @@
 let conceptsData = [];
 let allExercisesData = [];
 let filteredExercises = [];
+let wordChoiceData = [];
 let matchingSetsData = [];
 
-let currentCategory = 'articles'; // 'articles' | 'matching' | 'other'
+let currentCategory = 'articles'; // 'articles' | 'wordchoice' | 'matching' | 'other'
 let currentExIndex = 0;
+let currentWcIndex = 0;
 let currentMatchIndex = 0;
 
 // DOM Elements - Primary Tabs
@@ -18,6 +20,7 @@ const exercisesTab = document.getElementById('exercises-tab');
 // DOM Elements - Sub Tabs & Views
 const subTabBtns = document.querySelectorAll('.sub-tab-btn');
 const standardExView = document.getElementById('standard-ex-view');
+const wordchoiceExView = document.getElementById('wordchoice-ex-view');
 const matchingExView = document.getElementById('matching-ex-view');
 
 // DOM Elements - Standard Exercises
@@ -34,6 +37,19 @@ const feedbackExplain = document.getElementById('feedback-explain');
 const prevExBtn = document.getElementById('prev-ex-btn');
 const nextExBtn = document.getElementById('next-ex-btn');
 
+// DOM Elements - Word Choice Exercises
+const wcCounter = document.getElementById('wc-counter');
+const wcType = document.getElementById('wc-type');
+const wcPrompt = document.getElementById('wc-prompt');
+const wcHint = document.getElementById('wc-hint');
+const wcOptionsContainer = document.getElementById('wc-options-container');
+const wcFeedbackBox = document.getElementById('wc-feedback-box');
+const wcFeedbackStatus = document.getElementById('wc-feedback-status');
+const wcFeedbackCorrect = document.getElementById('wc-feedback-correct');
+const wcFeedbackExplain = document.getElementById('wc-feedback-explain');
+const prevWcBtn = document.getElementById('prev-wc-btn');
+const nextWcBtn = document.getElementById('next-wc-btn');
+
 // DOM Elements - Matching Exercises
 const matchCounter = document.getElementById('match-counter');
 const matchTitle = document.getElementById('match-title');
@@ -49,21 +65,23 @@ const nextMatchBtn = document.getElementById('next-match-btn');
 // Initialize App
 async function initApp() {
   try {
-    const [conceptsRes, exercisesRes, matchingRes] = await Promise.all([
+    const [conceptsRes, exercisesRes, wordChoiceRes, matchingRes] = await Promise.all([
       fetch('./Data/concepts.json'),
       fetch('./Data/exercises.json'),
+      fetch('./Data/wordchoice.json'),
       fetch('./Data/matching.json')
     ]);
 
     conceptsData = await conceptsRes.json();
     allExercisesData = await exercisesRes.json();
+    wordChoiceData = await wordChoiceRes.json();
     matchingSetsData = await matchingRes.json();
 
     renderConcepts();
     switchExerciseCategory(currentCategory);
   } catch (error) {
     console.error("Error loading JSON data:", error);
-    conceptsContainer.innerHTML = `<div class="loading-state">Failed to load data. Ensure you run via Live Server and have Data/matching.json created.</div>`;
+    conceptsContainer.innerHTML = `<div class="loading-state">Failed to load data. Ensure Data/concepts.json, Data/exercises.json, Data/wordchoice.json, and Data/matching.json exist.</div>`;
   }
 }
 
@@ -109,13 +127,17 @@ function switchExerciseCategory(category) {
     btn.classList.toggle('active', btn.dataset.category === category);
   });
 
-  if (category === 'matching') {
-    standardExView.classList.add('hidden');
+  standardExView.classList.add('hidden');
+  wordchoiceExView.classList.add('hidden');
+  matchingExView.classList.add('hidden');
+
+  if (category === 'wordchoice') {
+    wordchoiceExView.classList.remove('hidden');
+    loadWordChoice(currentWcIndex);
+  } else if (category === 'matching') {
     matchingExView.classList.remove('hidden');
-    currentMatchIndex = 0;
     loadMatchingSet(currentMatchIndex);
   } else {
-    matchingExView.classList.add('hidden');
     standardExView.classList.remove('hidden');
 
     if (category === 'articles') {
@@ -178,6 +200,64 @@ checkBtn.addEventListener('click', () => {
     feedbackStatus.className = "status incorrect";
   }
 });
+
+// Render Word Choice Exercise
+function loadWordChoice(index) {
+  if (!Array.isArray(wordChoiceData) || wordChoiceData.length === 0) {
+    wcCounter.innerText = 'Problem 0 of 0';
+    wcType.innerText = 'No Word Choice Questions';
+    wcPrompt.innerText = 'No items found in Data/wordchoice.json.';
+    wcHint.innerText = '';
+    wcOptionsContainer.innerHTML = '';
+    wcFeedbackBox.classList.add('hidden');
+    return;
+  }
+
+  const safeIndex = Math.max(0, Math.min(index, wordChoiceData.length - 1));
+  currentWcIndex = safeIndex;
+  const item = wordChoiceData[safeIndex];
+
+  wcCounter.innerText = `Problem ${safeIndex + 1} of ${wordChoiceData.length}`;
+  wcType.innerText = item.type || 'Word & Phrase Choice';
+  wcPrompt.innerText = item.prompt || '';
+  wcHint.innerText = item.hint ? `Hint: ${item.hint}` : '';
+  wcFeedbackBox.classList.add('hidden');
+
+  wcOptionsContainer.innerHTML = (item.options || []).map(opt => `
+    <button type="button" class="wc-option-btn" data-option="${opt}">${opt}</button>
+  `).join('');
+
+  wcOptionsContainer.querySelectorAll('.wc-option-btn').forEach(btn => {
+    btn.addEventListener('click', () => handleWordChoiceSelect(btn.dataset.option));
+  });
+}
+
+// Handle Word Choice Tap
+function handleWordChoiceSelect(selectedOption) {
+  const item = wordChoiceData[currentWcIndex];
+  const buttons = wcOptionsContainer.querySelectorAll('.wc-option-btn');
+
+  buttons.forEach(btn => {
+    btn.classList.remove('opt-correct', 'opt-incorrect');
+    if (btn.dataset.option === item.answer) {
+      btn.classList.add('opt-correct');
+    } else if (btn.dataset.option === selectedOption) {
+      btn.classList.add('opt-incorrect');
+    }
+  });
+
+  wcFeedbackBox.classList.remove('hidden');
+  wcFeedbackCorrect.innerText = `Correct Answer: ${item.answer}`;
+  wcFeedbackExplain.innerText = `English: ${item.explanationEn || ''}\nनेपाली: ${item.explanationNp || ''}`;
+
+  if (selectedOption === item.answer) {
+    wcFeedbackStatus.innerText = "✓ Correct!";
+    wcFeedbackStatus.className = "status correct";
+  } else {
+    wcFeedbackStatus.innerText = "✗ Not quite — see explanation below";
+    wcFeedbackStatus.className = "status incorrect";
+  }
+}
 
 // Render Interactive Matching Set (Question 2)
 function loadMatchingSet(index) {
@@ -289,6 +369,19 @@ nextExBtn.addEventListener('click', () => {
   if (filteredExercises.length === 0) return;
   currentExIndex = (currentExIndex + 1) % filteredExercises.length;
   loadExercise(currentExIndex);
+});
+
+// Word Choice Navigation
+prevWcBtn.addEventListener('click', () => {
+  if (wordChoiceData.length === 0) return;
+  currentWcIndex = (currentWcIndex - 1 + wordChoiceData.length) % wordChoiceData.length;
+  loadWordChoice(currentWcIndex);
+});
+
+nextWcBtn.addEventListener('click', () => {
+  if (wordChoiceData.length === 0) return;
+  currentWcIndex = (currentWcIndex + 1) % wordChoiceData.length;
+  loadWordChoice(currentWcIndex);
 });
 
 // Matching Set Navigation
