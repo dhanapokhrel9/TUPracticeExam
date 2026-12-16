@@ -33,6 +33,7 @@
       <!-- Sub-navigation for Exercise Categories -->
       <div class="sub-tab-nav">
         <button class="sub-tab-btn active" data-category="articles">Article Exercises</button>
+        <button class="sub-tab-btn" data-category="wordchoice">Word Choice</button>
         <button class="sub-tab-btn" data-category="matching">Matching Exercise</button>
         <button class="sub-tab-btn" data-category="other">Grammar & Rearrange</button>
       </div>
@@ -67,7 +68,34 @@
         </div>
       </div>
 
-      <!-- VIEW B: Interactive Column A & B Matching Sets -->
+      <!-- VIEW B: Interactive Word Choice (Tap to Select Option) -->
+      <div class="content-scroll hidden" id="wordchoice-ex-view">
+        <div class="exercise-header">
+          <span id="wc-counter">Problem 1 of 1</span>
+        </div>
+
+        <div class="exercise-card">
+          <div class="ex-type" id="wc-type">Word & Phrase Choice</div>
+          <div class="ex-prompt" id="wc-prompt">Loading question...</div>
+          <div class="ex-hint" id="wc-hint"></div>
+
+          <!-- Clickable Choice Buttons -->
+          <div class="wc-options-grid" id="wc-options-container"></div>
+
+          <div class="feedback-box hidden" id="wc-feedback-box">
+            <div class="status" id="wc-feedback-status"></div>
+            <div class="correct-ans" id="wc-feedback-correct"></div>
+            <div class="explanation" id="wc-feedback-explain"></div>
+          </div>
+        </div>
+
+        <div class="nav-controls">
+          <button id="prev-wc-btn">Previous</button>
+          <button id="next-wc-btn">Next</button>
+        </div>
+      </div>
+
+      <!-- VIEW C: Interactive Column A & B Matching Sets -->
       <div class="content-scroll hidden" id="matching-ex-view">
         <div class="exercise-header">
           <span id="match-counter">Set 1 of 1</span>
