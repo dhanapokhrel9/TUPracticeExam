@@ -9,6 +9,7 @@ let currentCategory = 'articles'; // 'articles' | 'wordchoice' | 'matching' | 'o
 let currentExIndex = 0;
 let currentWcIndex = 0;
 let currentMatchIndex = 0;
+let currentGrIndex = 0;
 
 // DOM Elements - Primary Tabs
 const conceptsContainer = document.getElementById('concepts-container');
@@ -22,8 +23,9 @@ const subTabBtns = document.querySelectorAll('.sub-tab-btn');
 const standardExView = document.getElementById('standard-ex-view');
 const wordchoiceExView = document.getElementById('wordchoice-ex-view');
 const matchingExView = document.getElementById('matching-ex-view');
+const grExView = document.getElementById('gr-ex-view');
 
-// DOM Elements - Standard Exercises
+// DOM Elements - Standard Exercises (Articles)
 const exCounter = document.getElementById('ex-counter');
 const exType = document.getElementById('ex-type');
 const exPrompt = document.getElementById('ex-prompt');
@@ -62,6 +64,19 @@ const matchExplanationsList = document.getElementById('match-explanations-list')
 const prevMatchBtn = document.getElementById('prev-match-btn');
 const nextMatchBtn = document.getElementById('next-match-btn');
 
+// DOM Elements - Grammar & Rearrange Multiple Choice
+const grCounter = document.getElementById('gr-counter');
+const grType = document.getElementById('gr-type');
+const grPrompt = document.getElementById('gr-prompt');
+const grHint = document.getElementById('gr-hint');
+const grOptionsContainer = document.getElementById('gr-options-container');
+const grFeedbackBox = document.getElementById('gr-feedback-box');
+const grFeedbackStatus = document.getElementById('gr-feedback-status');
+const grFeedbackCorrect = document.getElementById('gr-feedback-correct');
+const grFeedbackExplain = document.getElementById('gr-feedback-explain');
+const prevGrBtn = document.getElementById('prev-gr-btn');
+const nextGrBtn = document.getElementById('next-gr-btn');
+
 // Initialize App
 async function initApp() {
   try {
@@ -81,7 +96,7 @@ async function initApp() {
     switchExerciseCategory(currentCategory);
   } catch (error) {
     console.error("Error loading JSON data:", error);
-    conceptsContainer.innerHTML = `<div class="loading-state">Failed to load data. Ensure Data/concepts.json, Data/exercises.json, Data/wordchoice.json, and Data/matching.json exist.</div>`;
+    conceptsContainer.innerHTML = `<div class="loading-state">Failed to load data. Ensure all JSON files in ./Data/ exist and are valid JSON.</div>`;
   }
 }
 
@@ -130,6 +145,7 @@ function switchExerciseCategory(category) {
   standardExView.classList.add('hidden');
   wordchoiceExView.classList.add('hidden');
   matchingExView.classList.add('hidden');
+  grExView.classList.add('hidden');
 
   if (category === 'wordchoice') {
     wordchoiceExView.classList.remove('hidden');
@@ -137,26 +153,25 @@ function switchExerciseCategory(category) {
   } else if (category === 'matching') {
     matchingExView.classList.remove('hidden');
     loadMatchingSet(currentMatchIndex);
+  } else if (category === 'other') {
+    filteredExercises = allExercisesData.filter(ex => {
+      const t = (ex.type || '').toLowerCase();
+      return !t.includes('article') && !t.includes('matching');
+    });
+    currentGrIndex = 0;
+    grExView.classList.remove('hidden');
+    loadGrammarRearrange(currentGrIndex);
   } else {
-    standardExView.classList.remove('hidden');
-
-    if (category === 'articles') {
-      filteredExercises = allExercisesData.filter(ex =>
-        (ex.type || '').toLowerCase().includes('article')
-      );
-    } else {
-      filteredExercises = allExercisesData.filter(ex => {
-        const t = (ex.type || '').toLowerCase();
-        return !t.includes('article') && !t.includes('matching');
-      });
-    }
-
+    filteredExercises = allExercisesData.filter(ex =>
+      (ex.type || '').toLowerCase().includes('article')
+    );
     currentExIndex = 0;
+    standardExView.classList.remove('hidden');
     loadExercise(currentExIndex);
   }
 }
 
-// Render Standard Exercise Item
+// Render Standard Exercise Item (Articles)
 function loadExercise(index) {
   if (!Array.isArray(filteredExercises) || filteredExercises.length === 0) {
     exCounter.innerText = 'Problem 0 of 0';
@@ -200,6 +215,84 @@ checkBtn.addEventListener('click', () => {
     feedbackStatus.className = "status incorrect";
   }
 });
+
+// Build Multiple-Choice Options Fallback if Missing in JSON
+function getMcOptions(item) {
+  if (Array.isArray(item.options) && item.options.length > 0) {
+    return item.options;
+  }
+  const ans = item.answer || '';
+  const rawPrompt = (item.prompt || '').replace(/^Rearrange:\s*/i, '');
+  const parts = rawPrompt.split('/').map(s => s.trim()).filter(Boolean);
+  const pool = [ans];
+  if (parts.length >= 3) {
+    pool.push(parts.slice().reverse().join(' '));
+    pool.push(parts.slice(1).concat(parts[0]).join(' '));
+  }
+  return [...new Set(pool)].filter(Boolean);
+}
+
+// Render Multiple-Choice Grammar & Rearrange
+function loadGrammarRearrange(index) {
+  if (!Array.isArray(filteredExercises) || filteredExercises.length === 0) {
+    grCounter.innerText = 'Problem 0 of 0';
+    grType.innerText = 'No Grammar & Rearrange Questions';
+    grPrompt.innerText = 'No items found for this category yet.';
+    grHint.innerText = '';
+    grOptionsContainer.innerHTML = '';
+    grFeedbackBox.classList.add('hidden');
+    return;
+  }
+
+  const safeIndex = Math.max(0, Math.min(index, filteredExercises.length - 1));
+  currentGrIndex = safeIndex;
+  const item = filteredExercises[safeIndex];
+  const options = getMcOptions(item);
+
+  grCounter.innerText = `Problem ${safeIndex + 1} of ${filteredExercises.length}`;
+  grType.innerText = item.type || 'Grammar & Rearrange';
+  grPrompt.innerText = item.prompt || '';
+  grHint.innerText = item.hint ? `Hint: ${item.hint}` : '';
+  grFeedbackBox.classList.add('hidden');
+
+  grOptionsContainer.innerHTML = options.map(opt => `
+    <button type="button" class="wc-option-btn" data-option="${opt}">${opt}</button>
+  `).join('');
+
+  grOptionsContainer.querySelectorAll('.wc-option-btn').forEach(btn => {
+    btn.addEventListener('click', () => handleGrSelect(btn.dataset.option));
+  });
+}
+
+// Handle Grammar & Rearrange Multiple-Choice Selection
+function handleGrSelect(selectedOption) {
+  const item = filteredExercises[currentGrIndex];
+  const buttons = grOptionsContainer.querySelectorAll('.wc-option-btn');
+  const norm = str => (str || '').trim().toLowerCase().replace(/\.$/, '');
+  const correctNorm = norm(item.answer);
+
+  buttons.forEach(btn => {
+    btn.classList.remove('opt-correct', 'opt-incorrect');
+    const btnNorm = norm(btn.dataset.option);
+    if (btnNorm === correctNorm) {
+      btn.classList.add('opt-correct');
+    } else if (btn.dataset.option === selectedOption) {
+      btn.classList.add('opt-incorrect');
+    }
+  });
+
+  grFeedbackBox.classList.remove('hidden');
+  grFeedbackCorrect.innerText = `Correct Answer: ${item.answer}`;
+  grFeedbackExplain.innerText = `English: ${item.explanationEn || ''}\nनेपाली: ${item.explanationNp || ''}`;
+
+  if (norm(selectedOption) === correctNorm) {
+    grFeedbackStatus.innerText = "✓ Correct!";
+    grFeedbackStatus.className = "status correct";
+  } else {
+    grFeedbackStatus.innerText = "✗ Not quite — see explanation below";
+    grFeedbackStatus.className = "status incorrect";
+  }
+}
 
 // Render Word Choice Exercise
 function loadWordChoice(index) {
@@ -259,7 +352,7 @@ function handleWordChoiceSelect(selectedOption) {
   }
 }
 
-// Render Interactive Matching Set (Question 2)
+// Render Interactive Matching Set
 function loadMatchingSet(index) {
   if (!Array.isArray(matchingSetsData) || matchingSetsData.length === 0) {
     matchCounter.innerText = 'Set 0 of 0';
@@ -369,6 +462,19 @@ nextExBtn.addEventListener('click', () => {
   if (filteredExercises.length === 0) return;
   currentExIndex = (currentExIndex + 1) % filteredExercises.length;
   loadExercise(currentExIndex);
+});
+
+// Grammar & Rearrange Multiple Choice Navigation
+prevGrBtn.addEventListener('click', () => {
+  if (filteredExercises.length === 0) return;
+  currentGrIndex = (currentGrIndex - 1 + filteredExercises.length) % filteredExercises.length;
+  loadGrammarRearrange(currentGrIndex);
+});
+
+nextGrBtn.addEventListener('click', () => {
+  if (filteredExercises.length === 0) return;
+  currentGrIndex = (currentGrIndex + 1) % filteredExercises.length;
+  loadGrammarRearrange(currentGrIndex);
 });
 
 // Word Choice Navigation
