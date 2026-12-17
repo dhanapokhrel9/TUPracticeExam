@@ -12,7 +12,7 @@
     <header class="app-header">
       <span class="badge">Eng. Ed. 411</span>
       <h1>TU General English Hub</h1>
-      <p>Grammar Concepts & Interactive Practice</p>
+      <p>Grammar Concepts &amp; Interactive Practice</p>
     </header>
 
     <!-- Primary Navigation Tabs -->
@@ -35,10 +35,10 @@
         <button class="sub-tab-btn active" data-category="articles">Article Exercises</button>
         <button class="sub-tab-btn" data-category="wordchoice">Word Choice</button>
         <button class="sub-tab-btn" data-category="matching">Matching Exercise</button>
-        <button class="sub-tab-btn" data-category="other">Grammar & Rearrange</button>
+        <button class="sub-tab-btn" data-category="other">Grammar &amp; Rearrange</button>
       </div>
 
-      <!-- VIEW A: Standard Fill-in / Rearrange Exercises (Articles & Other) -->
+      <!-- VIEW A: Standard Fill-in Exercises (Articles) -->
       <div class="content-scroll" id="standard-ex-view">
         <div class="exercise-header">
           <span id="ex-counter">Loading...</span>
@@ -48,7 +48,7 @@
           <div class="ex-type" id="ex-type">Question Type</div>
           <div class="ex-prompt" id="ex-prompt">Select an exercise...</div>
           <div class="ex-hint" id="ex-hint"></div>
-          
+
           <div class="ex-input-area">
             <textarea id="ex-user-input" placeholder="Type your answer here..." rows="3"></textarea>
           </div>
@@ -75,11 +75,10 @@
         </div>
 
         <div class="exercise-card">
-          <div class="ex-type" id="wc-type">Word & Phrase Choice</div>
+          <div class="ex-type" id="wc-type">Word &amp; Phrase Choice</div>
           <div class="ex-prompt" id="wc-prompt">Loading question...</div>
           <div class="ex-hint" id="wc-hint"></div>
 
-          <!-- Clickable Choice Buttons -->
           <div class="wc-options-grid" id="wc-options-container"></div>
 
           <div class="feedback-box hidden" id="wc-feedback-box">
@@ -105,10 +104,7 @@
           <div class="ex-type" id="match-title">Question 2: Sentence Matching</div>
           <p class="match-instruction">Match the sentence beginnings in <strong>Column A</strong> to the correct endings in <strong>Column B</strong>.</p>
 
-          <!-- Column B Reference Box -->
           <div class="column-b-box" id="column-b-list"></div>
-
-          <!-- Column A Interactive Rows -->
           <div class="matching-rows" id="matching-rows-container"></div>
 
           <button class="action-btn" id="check-match-btn">Check Matches</button>
@@ -122,6 +118,32 @@
         <div class="nav-controls">
           <button id="prev-match-btn">Previous Set</button>
           <button id="next-match-btn">Next Set</button>
+        </div>
+      </div>
+
+      <!-- VIEW D: Multiple-Choice Grammar & Rearrange -->
+      <div class="content-scroll hidden" id="gr-ex-view">
+        <div class="exercise-header">
+          <span id="gr-counter">Problem 1 of 1</span>
+        </div>
+
+        <div class="exercise-card">
+          <div class="ex-type" id="gr-type">Grammar &amp; Rearrange</div>
+          <div class="ex-prompt" id="gr-prompt">Loading question...</div>
+          <div class="ex-hint" id="gr-hint"></div>
+
+          <div class="wc-options-grid" id="gr-options-container"></div>
+
+          <div class="feedback-box hidden" id="gr-feedback-box">
+            <div class="status" id="gr-feedback-status"></div>
+            <div class="correct-ans" id="gr-feedback-correct"></div>
+            <div class="explanation" id="gr-feedback-explain"></div>
+          </div>
+        </div>
+
+        <div class="nav-controls">
+          <button id="prev-gr-btn">Previous</button>
+          <button id="next-gr-btn">Next</button>
         </div>
       </div>
     </section>
