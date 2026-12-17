@@ -401,3 +401,10 @@ textarea:focus {
 .hidden {
   display: none !important;
 }
+
+#gr-options-container .wc-option-btn {
+  text-align: left;
+  line-height: 1.4;
+  white-space: normal;
+  word-break: break-word;
+}
