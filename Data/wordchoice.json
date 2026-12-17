@@ -1,5 +1,185 @@
 [
   {
+    "type": "Transitions & Coherence",
+    "prompt": "The summer was exceptionally dry this year. ______, last year we had record-breaking rainfall.",
+    "hint": "Shows a direct contrast between this year and last year.",
+    "options": ["In contrast", "Therefore", "Moreover", "For example"],
+    "answer": "In contrast",
+    "explanationEn": "'In contrast' introduces a clear difference between two contrasting situations.",
+    "explanationNp": "'In contrast' ले दुई फरक वा विपरीत अवस्थाबीचको तुलना/विरोध देखाउँछ।"
+  },
+  {
+    "type": "Transitions & Coherence",
+    "prompt": "The team faced numerous setbacks during the project. ______, they managed to complete it on time.",
+    "hint": "Shows an unexpected positive result despite difficulties.",
+    "options": ["Nevertheless", "Therefore", "For example", "In addition to"],
+    "answer": "Nevertheless",
+    "explanationEn": "'Nevertheless' means 'in spite of that' and connects a difficulty with a contrasting outcome.",
+    "explanationNp": "'Nevertheless' को अर्थ 'त्यसो भए तापनि / तैपनि' हुन्छ र समस्याका बाबजुद भएको नतिजा जोड्दा प्रयोग गरिन्छ।"
+  },
+  {
+    "type": "Transitions & Coherence",
+    "prompt": "The demand for electric cars is rising rapidly. ______, manufacturers are increasing their production to meet the needs of the market.",
+    "hint": "Shows cause and effect / result.",
+    "options": ["Therefore", "In contrast", "For example", "In spite of"],
+    "answer": "Therefore",
+    "explanationEn": "'Therefore' introduces a logical result or consequence of the previous statement.",
+    "explanationNp": "अघिल्लो कारणको नतिजा (Result) देखाउन 'Therefore' (त्यसैले) प्रयोग हुन्छ।"
+  },
+  {
+    "type": "Transitions & Coherence",
+    "prompt": "Many fruits are rich in vitamins and minerals. ______, oranges are a great source of vitamin C.",
+    "hint": "Gives a specific instance of the general group ('fruits').",
+    "options": ["For example", "Nevertheless", "In contrast", "In spite of"],
+    "answer": "For example",
+    "explanationEn": "'For example' introduces a specific example illustrating a general claim.",
+    "explanationNp": "सामान्य भनाइको एउटा खास उदाहरण दिन 'For example' (उदाहरणका लागि) प्रयोग हुन्छ।"
+  },
+  {
+    "type": "Transitions & Coherence",
+    "prompt": "The new policy has improved employee satisfaction. ______, it has also increased overall productivity.",
+    "hint": "Adds another supporting point in the same direction.",
+    "options": ["Moreover", "In contrast", "Therefore", "In spite of"],
+    "answer": "Moreover",
+    "explanationEn": "'Moreover' adds extra supporting information to reinforce the first point.",
+    "explanationNp": "अघिल्लो कुरामा थप सकारात्मक जानकारी जोड्न 'Moreover' (यसबाहेक / अझै) प्रयोग हुन्छ।"
+  },
+  {
+    "type": "Transitions & Coherence",
+    "prompt": "______ the heavy rain, the outdoor event was a great success.",
+    "hint": "Prepositional phrase used before a noun phrase ('the heavy rain') to show contrast.",
+    "options": ["In spite of", "Therefore", "Moreover", "For example"],
+    "answer": "In spite of",
+    "explanationEn": "'In spite of' is followed by a noun phrase ('the heavy rain') to express contrast.",
+    "explanationNp": "'In spite of' पछि Noun phrase ('the heavy rain') आएर विपरीत अवस्था देखाउँछ।"
+  },
+  {
+    "type": "Transitions & Coherence",
+    "prompt": "______ his role as a professor, Dr. Smith is also a renowned author.",
+    "hint": "Prepositional phrase followed by a noun phrase ('his role as a professor') to add information.",
+    "options": ["In addition to", "In contrast", "Therefore", "Nevertheless"],
+    "answer": "In addition to",
+    "explanationEn": "'In addition to' is followed by a noun phrase to add another role or quality.",
+    "explanationNp": "Noun phrase ('his role as a professor') पछि अर्को विशेषता थप्न 'In addition to' प्रयोग हुन्छ।"
+  },
+  {
+    "type": "Transitions & Coherence",
+    "prompt": "She did not prepare thoroughly for the presentation; ______, she struggled to answer the audience's questions.",
+    "hint": "Introduces the direct consequence of not preparing.",
+    "options": ["consequently", "however", "similarly", "for instance"],
+    "answer": "consequently",
+    "explanationEn": "'consequently' signals a direct result or outcome of the preceding action.",
+    "explanationNp": "'consequently' (फलस्वरूप) ले अघिल्लो कार्यको प्रत्यक्ष नतिजा देखाउँछ।"
+  },
+  {
+    "type": "Transitions & Coherence",
+    "prompt": "Online classes offer great flexibility for working students. ______, they require strong self-discipline.",
+    "hint": "Introduces a contrasting drawback.",
+    "options": ["However", "Therefore", "Furthermore", "Likewise"],
+    "answer": "However",
+    "explanationEn": "'However' introduces a contrasting point or limitation after a positive statement.",
+    "explanationNp": "सकारात्मक कुरापछि विपरीत पक्ष वा सीमा देखाउन 'However' (तथापि / तर) प्रयोग हुन्छ।"
+  },
+  {
+    "type": "Transitions & Coherence",
+    "prompt": "Regular exercise strengthens the heart. ______, it helps reduce stress and improve sleep quality.",
+    "hint": "Adds another related benefit.",
+    "options": ["Furthermore", "In contrast", "Otherwise", "Instead"],
+    "answer": "Furthermore",
+    "explanationEn": "'Furthermore' adds another supporting point of equal or greater importance.",
+    "explanationNp": "थप समर्थक जानकारी वा फाइदा जोड्न 'Furthermore' (यसका साथै) प्रयोग हुन्छ।"
+  },
+  {
+    "type": "Transitions & Coherence",
+    "prompt": "You should leave home thirty minutes early; ______, you might miss the morning bus.",
+    "hint": "Warns about what happens if you do not follow the advice.",
+    "options": ["otherwise", "moreover", "similarly", "as a result"],
+    "answer": "otherwise",
+    "explanationEn": "'otherwise' introduces the negative consequence if the preceding advice is ignored.",
+    "explanationNp": "अघिल्लो सल्लाह नमानेमा हुने नतिजा देखाउन 'otherwise' (नत्रभने) प्रयोग हुन्छ।"
+  },
+  {
+    "type": "Transitions & Coherence",
+    "prompt": "Many Asian countries rely heavily on agriculture. ______, several South American nations depend on farming exports.",
+    "hint": "Highlights a similarity between two regions.",
+    "options": ["Similarly", "However", "Therefore", "For example"],
+    "answer": "Similarly",
+    "explanationEn": "'Similarly' shows a comparison or likeness between two ideas.",
+    "explanationNp": "दुई कुराबीच समानता देखाउन 'Similarly' (त्यसैगरी) प्रयोग हुन्छ।"
+  },
+  {
+    "type": "Transitions & Coherence",
+    "prompt": "He wanted to buy a new laptop this month. ______, he decided to save the money for tuition fees.",
+    "hint": "Indicates a replacement or alternative choice.",
+    "options": ["Instead", "Moreover", "Therefore", "In addition"],
+    "answer": "Instead",
+    "explanationEn": "'Instead' signals that one action was chosen in place of another.",
+    "explanationNp": "एउटा कामको सट्टा अर्को काम रोजिएको देखाउन 'Instead' (त्यसको सट्टा) प्रयोग हुन्छ।"
+  },
+  {
+    "type": "Transitions & Coherence",
+    "prompt": "Certain indoor plants purify the air effectively. ______, snake plants and peace lilies remove common toxins.",
+    "hint": "Introduces specific examples of indoor plants.",
+    "options": ["For instance", "Nevertheless", "In contrast", "Consequently"],
+    "answer": "For instance",
+    "explanationEn": "'For instance' is synonymous with 'for example' and introduces specific cases.",
+    "explanationNp": "'For instance' को अर्थ 'उदाहरणका लागि' हुन्छ र यसले विशेष उदाहरण प्रस्तुत गर्छ।"
+  },
+  {
+    "type": "Transitions & Coherence",
+    "prompt": "______ the sudden power outage, the students continued studying by candlelight.",
+    "hint": "Followed by a noun phrase ('the sudden power outage') to show concession.",
+    "options": ["Despite", "Because", "Therefore", "Moreover"],
+    "answer": "Despite",
+    "explanationEn": "'Despite' (without 'of') is followed by a noun phrase to express contrast or concession.",
+    "explanationNp": "'Despite' पछि Noun phrase आएर अवरोधका बाबजुद काम जारी रहेको बुझाउँछ।"
+  },
+  {
+    "type": "Transitions & Coherence",
+    "prompt": "First, read the passage carefully to grasp the main idea. ______, underline the key dates and names.",
+    "hint": "Shows the next step in a sequence.",
+    "options": ["Next", "However", "In contrast", "Thus"],
+    "answer": "Next",
+    "explanationEn": "'Next' indicates chronological or procedural order following the first step.",
+    "explanationNp": "चरणबद्ध क्रममा अर्को काम देखाउन 'Next' (त्यसपछि) प्रयोग हुन्छ।"
+  },
+  {
+    "type": "Transitions & Coherence",
+    "prompt": "The library stayed open late during exam week; ______, students had plenty of time to finish their research.",
+    "hint": "Shows the logical result of staying open late.",
+    "options": ["thus", "nevertheless", "in contrast", "for example"],
+    "answer": "thus",
+    "explanationEn": "'thus' is a formal transition indicating a direct result or consequence.",
+    "explanationNp": "औपचारिक रूपमा नतिजा देखाउन 'thus' (यसरी / त्यसैले) प्रयोग हुन्छ।"
+  },
+  {
+    "type": "Transitions & Coherence",
+    "prompt": "______ speaking English fluently, Sita can also read and write Nepali and Hindi.",
+    "hint": "Followed by a gerund phrase ('speaking English fluently') to add another skill.",
+    "options": ["Besides", "In contrast", "Therefore", "However"],
+    "answer": "Besides",
+    "explanationEn": "'Besides' means 'in addition to' and is followed by a noun or -ing form.",
+    "explanationNp": "'Besides' को अर्थ 'यसको अतिरिक्त / बाहेक' हुन्छ र थप सीप वा जानकारी जोड्छ।"
+  },
+  {
+    "type": "Transitions & Coherence",
+    "prompt": "The old bridge was closed for urgent repairs. ______, commuters had to take a longer detour route.",
+    "hint": "Introduces the effect of closing the bridge.",
+    "options": ["As a result", "In contrast", "For instance", "Moreover"],
+    "answer": "As a result",
+    "explanationEn": "'As a result' clearly connects a cause with its direct effect.",
+    "explanationNp": "कुनै घटनाको प्रत्यक्ष परिणाम देखाउन 'As a result' (फलस्वरूप) प्रयोग हुन्छ।"
+  },
+  {
+    "type": "Transitions & Coherence",
+    "prompt": "The novel had a slow beginning. ______, the final chapters were thrilling and unforgettable.",
+    "hint": "Shows a contrast/turnaround from the slow beginning.",
+    "options": ["Nonetheless", "Therefore", "Similarly", "For example"],
+    "answer": "Nonetheless",
+    "explanationEn": "'Nonetheless' means 'in spite of that' and highlights a positive turnaround despite an earlier flaw.",
+    "explanationNp": "'Nonetheless' (तैपनि / त्यसो भए तापनि) ले अघिल्लो कमजोरीका बाबजुद भएको राम्रो पक्षलाई जोड्छ।"
+  },
+  {
     "type": "Word Choice: Adjective vs. Adverb",
     "prompt": "The explanation in the textbook was clear and ______ to follow.",
     "hint": "Describes how easy it was to follow the explanation.",
