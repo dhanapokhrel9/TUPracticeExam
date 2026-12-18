@@ -1,230 +1,192 @@
 [
   {
-    "id": "tu-2081-exam-q2",
-    "title": "TU 2081 Exam Paper (Exact Question 2)",
+    "title": "Question 2: Compound Modifiers Matching (TU 2081)",
     "columnB": [
-      { "key": "a", "text": "near each other." },
-      { "key": "b", "text": "by now." },
-      { "key": "c", "text": "among the best in the country." },
-      { "key": "d", "text": "through the night." },
-      { "key": "e", "text": "inside the house." },
-      { "key": "f", "text": "under my jacket." },
-      { "key": "g", "text": "apart from the wet weather." }
+      { "key": "A", "text": "spoken." },
+      { "key": "B", "text": "matched couple." },
+      { "key": "C", "text": "sided shape." },
+      { "key": "D", "text": "haired boy." },
+      { "key": "E", "text": "breaking story." },
+      { "key": "F", "text": "hearted effort to help." },
+      { "key": "G", "text": "skinned if you want to be a politician." }
     ],
     "items": [
       {
-        "stem": "It's already 11.30. The last bus may have left",
-        "answerKey": "b",
-        "explanationEn": "'by now' indicates an action expected to have happened up to the current moment.",
-        "explanationNp": "'by now' ले अहिलेसम्ममा गाडी छुटिसकेको हुनसक्छ भन्ने समय जनाउँछ।"
+        "stem": "The film has a heart-",
+        "answerKey": "E",
+        "explanationEn": "'heart-breaking story' is a compound adjective describing an emotionally moving film.",
+        "explanationNp": "'heart-breaking story' ले मन छुने वा भावुक कथा बुझाउँछ।"
       },
       {
-        "stem": "Most of the time our cat stays",
-        "answerKey": "e",
-        "explanationEn": "'inside the house' logically completes where a domestic pet stays.",
-        "explanationNp": "'inside the house' ले बिरालो प्रायः घरभित्र बस्छ भन्ने स्थान जनाउँछ।"
+        "stem": "She sits next to a blond-",
+        "answerKey": "D",
+        "explanationEn": "'blond-haired boy' describes a boy with light/blond hair.",
+        "explanationNp": "'blond-haired boy' ले सुनौलो वा हल्का रङको कपाल भएको केटा बुझाउँछ।"
       },
       {
-        "stem": "Hari's test result was",
-        "answerKey": "c",
-        "explanationEn": "'among the best in the country' describes high academic performance.",
-        "explanationNp": "'among the best in the country' ले देशकै उत्कृष्टमध्ये एक भन्ने अर्थ दिन्छ।"
+        "stem": "He only made a half-",
+        "answerKey": "F",
+        "explanationEn": "'half-hearted effort to help' means a lack of full enthusiasm or sincerity.",
+        "explanationNp": "'half-hearted effort' ले पूरा जोस वा मन नलगाई गरिएको प्रयास जनाउँछ।"
       },
       {
-        "stem": "In order to finish my assignment, I had to work all",
-        "answerKey": "d",
-        "explanationEn": "'all through the night' expresses continuous duration throughout the night.",
-        "explanationNp": "'through the night' ले रातभरि निरन्तर काम गरेको जनाउँछ।"
+        "stem": "You have to be very thick-",
+        "answerKey": "G",
+        "explanationEn": "'thick-skinned' describes someone who is not easily offended by criticism.",
+        "explanationNp": "'thick-skinned' ले आलोचना वा टिप्पणीबाट सजिलै चित्त नदुखाउने स्वभाव जनाउँछ।"
       },
       {
-        "stem": "All their lives, Rabin and Rina have lived",
-        "answerKey": "a",
-        "explanationEn": "'near each other' describes geographic closeness.",
-        "explanationNp": "'near each other' ले जीवनभर एक-अर्काको नजिक बसेको जनाउँछ।"
+        "stem": "An octagon is an eight-",
+        "answerKey": "C",
+        "explanationEn": "'eight-sided shape' defines a polygon with eight sides.",
+        "explanationNp": "'eight-sided shape' ले आठवटा भुजा भएको आकार (अष्टभुज) जनाउँछ।"
       },
       {
-        "stem": "Can you pass me my keys? I think they're on the table,",
-        "answerKey": "f",
-        "explanationEn": "In the original exam set, 'under my jacket' specifies where on the table the keys are hidden.",
-        "explanationNp": "टेबलमा मेरो ज्याकेटमुनि (under my jacket) साँचो छ भन्ने अर्थ लाग्छ।"
+        "stem": "They are a very well-",
+        "answerKey": "B",
+        "explanationEn": "'well-matched couple' refers to two people who suit each other well.",
+        "explanationNp": "'well-matched couple' ले एक-अर्कासँग राम्रो मेल खाने जोडी बुझाउँछ।"
       },
       {
-        "stem": "It was a perfect holiday,",
-        "answerKey": "g",
-        "explanationEn": "'apart from' means 'except for', introducing the only downside to an otherwise great holiday.",
-        "explanationNp": "'apart from the wet weather' को अर्थ 'वर्षाको मौसम बाहेक' छुट्टी एकदमै राम्रो रह्यो भन्ने हुन्छ।"
+        "stem": "He is rather shy and quietly-",
+        "answerKey": "A",
+        "explanationEn": "'quietly-spoken' describes someone who speaks softly and gently.",
+        "explanationNp": "'quietly-spoken' ले बिस्तारै र नरम आवाजमा बोल्ने मानिस जनाउँछ।"
       }
     ]
   },
   {
-    "id": "matching-set-1",
-    "title": "Practice Set 1: Conditionals & Contrast",
+    "title": "Question 2: Sentence Matching (Set 1)",
     "columnB": [
-      { "key": "a", "text": "unless you study hard for the finals." },
-      { "key": "b", "text": "right on the kitchen counter." },
-      { "key": "c", "text": "while she was reading a book." },
-      { "key": "d", "text": "if we had left home ten minutes earlier." },
-      { "key": "e", "text": "right on the living room sofa." }
+      { "key": "A", "text": "in the school library." },
+      { "key": "B", "text": "until the rain stopped." },
+      { "key": "C", "text": "more fluently than last year." },
+      { "key": "D", "text": "because she missed the morning bus." },
+      { "key": "E", "text": "before the exam began." },
+      { "key": "F", "text": "with great enthusiasm." }
     ],
     "items": [
       {
-        "stem": "She was so exhausted after work that she fell asleep",
-        "answerKey": "e",
-        "explanationEn": "Cause-and-effect structure ('so... that') describing where she fell asleep.",
-        "explanationNp": "काम गरेर उनी यति थाकेकी थिइन् कि लिभिङ रुमको सोफामै निदाइन्।"
+        "stem": "The students revised their grammar notes",
+        "answerKey": "E",
+        "explanationEn": "'before the exam began' naturally completes the sequence of studying right prior to the test.",
+        "explanationNp": "परीक्षा सुरु हुनुभन्दा ठीक अगाडि नोट्स दोहोर्‍याएको सन्दर्भ मिल्ने अन्त्य 'before the exam began' हो।"
       },
       {
-        "stem": "We wouldn't have missed the flight",
-        "answerKey": "d",
-        "explanationEn": "Third conditional structure: 'wouldn't have + V3' pairs with 'if + past perfect'.",
-        "explanationNp": "यदि हामी दस मिनेट अगाडि घरबाट निस्किएको भए, उडान छुटाउने थिएनौं।"
+        "stem": "We waited under the veranda",
+        "answerKey": "B",
+        "explanationEn": "'until the rain stopped' explains how long the group stayed under cover.",
+        "explanationNp": "पानी नरोकिन्जेल बरण्डामुनि पर्खिएको समय जनाउन 'until the rain stopped' मिल्छ।"
       },
       {
-        "stem": "You won't pass the semester exam",
-        "answerKey": "a",
-        "explanationEn": "'unless' means 'if not', establishing a condition for passing.",
-        "explanationNp": "जबसम्म तिमी फाइनल परीक्षाको लागि कडा मेहनत गर्दैनौ, पास हुनेछैनौ।"
+        "stem": "Rina arrived late to college",
+        "answerKey": "D",
+        "explanationEn": "'because she missed the morning bus' gives the reason for arriving late.",
+        "explanationNp": "ढिलो पुग्नुको कारण (Reason) देखाउन 'because she missed the morning bus' उपयुक्त छ।"
       },
       {
-        "stem": "I left my car keys",
-        "answerKey": "b",
-        "explanationEn": "Logical physical location inside a house where keys are placed.",
-        "explanationNp": "मैले मेरो गाडीको साँचो भान्छाको काउन्टरमै छोडेँ।"
+        "stem": "He speaks English much",
+        "answerKey": "C",
+        "explanationEn": "'more fluently than last year' completes the comparative structure with 'much'.",
+        "explanationNp": "गत वर्षको तुलनामा अझ राम्ररी अङ्ग्रेजी बोल्ने अर्थ दिन 'more fluently than last year' मिल्छ।"
       },
       {
-        "stem": "The telephone started ringing",
-        "answerKey": "c",
-        "explanationEn": "'while' connects a sudden past action with an ongoing background action.",
-        "explanationNp": "उनी किताब पढिरहेको बेला फोन बज्न थाल्यो।"
+        "stem": "The participants joined the workshop",
+        "answerKey": "F",
+        "explanationEn": "'with great enthusiasm' describes the eager manner in which they participated.",
+        "explanationNp": "सहभागीहरूले देखाएको उत्साह र जोस बुझाउन 'with great enthusiasm' मिल्छ।"
       }
     ]
   },
   {
-    "id": "matching-set-2",
-    "title": "Practice Set 2: Time & Subject Agreement",
+    "title": "Question 2: Sentence Matching (Set 2)",
     "columnB": [
-      { "key": "a", "text": "until the manager arrived." },
-      { "key": "b", "text": "were present at the meeting." },
-      { "key": "c", "text": "rather than coffee in the morning." },
-      { "key": "d", "text": "the train had already departed." },
-      { "key": "e", "text": "that everyone thought he was a native speaker." }
+      { "key": "A", "text": "by the end of this month." },
+      { "key": "B", "text": "although the road was slippery." },
+      { "key": "C", "text": "to submit the application form." },
+      { "key": "D", "text": "who teaches foundation English." },
+      { "key": "E", "text": "had already left the hall." },
+      { "key": "F", "text": "across the wooden bridge." }
     ],
     "items": [
       {
-        "stem": "Neither the teacher nor the students",
-        "answerKey": "b",
-        "explanationEn": "With 'neither... nor', the verb agrees with the closer plural subject ('students' -> 'were').",
-        "explanationNp": "नजिकको कर्ता (students - बहुवचन) अनुसार क्रिया (were) प्रयोग हुन्छ।"
+        "stem": "The cyclists rode carefully",
+        "answerKey": "B",
+        "explanationEn": "'although the road was slippery' introduces a contrast explaining why they rode carefully.",
+        "explanationNp": "बाटो चिप्लो भए तापनि सावधानीपूर्वक साइकल चलाएको विपरीत अवस्था देखाउन 'although the road was slippery' मिल्छ।"
       },
       {
-        "stem": "She prefers drinking green tea",
-        "answerKey": "c",
-        "explanationEn": "'prefer' pairs with 'rather than' to compare two choices.",
-        "explanationNp": "उनले बिहान कफीको सट्टा ग्रिन टी पिउन रुचाउँछिन्।"
+        "stem": "She went to the administration office",
+        "answerKey": "C",
+        "explanationEn": "'to submit the application form' states the purpose of visiting the office.",
+        "explanationNp": "कार्यालय जानुको उद्देश्य (Purpose) देखाउन 'to submit the application form' मिल्छ।"
       },
       {
-        "stem": "The office remained closed",
-        "answerKey": "a",
-        "explanationEn": "'until' shows continuity up to a specific event.",
-        "explanationNp": "प्रबन्धक नआएसम्म कार्यालय बन्द नै रह्यो।"
+        "stem": "By the time we arrived, the guest speaker",
+        "answerKey": "E",
+        "explanationEn": "'had already left the hall' completes the past perfect sequence before 'we arrived'.",
+        "explanationNp": "हामी पुग्नुभन्दा पहिले नै वक्ता हलबाट निस्किसकेको भूतकालीन क्रम देखाउन 'had already left the hall' मिल्छ।"
       },
       {
-        "stem": "By the time we reached the station,",
-        "answerKey": "d",
-        "explanationEn": "'By the time' pairs simple past with a past perfect action that occurred earlier.",
-        "explanationNp": "हामी स्टेशन पुग्दा नपुग्दै ट्रेन छुटिसकेको थियो।"
+        "stem": "Mr. Sharma is the senior lecturer",
+        "answerKey": "D",
+        "explanationEn": "'who teaches foundation English' is a relative clause identifying Mr. Sharma.",
+        "explanationNp": "श्री शर्मा को हुनुहुन्छ भनेर चिनाउन Relative Clause 'who teaches foundation English' मिल्छ।"
       },
       {
-        "stem": "He spoke English so fluently",
-        "answerKey": "e",
-        "explanationEn": "'so + adverb + that' introduces the result of his fluency.",
-        "explanationNp": "उनले अंग्रेजी यति प्रवाहपूर्ण बोले कि सबैले उनलाई मूल भाषाई ठाने।"
+        "stem": "The villagers walked slowly",
+        "answerKey": "F",
+        "explanationEn": "'across the wooden bridge' shows the path taken by the villagers.",
+        "explanationNp": "गाउँलेहरू हिँडेको बाटो वा स्थान देखाउन 'across the wooden bridge' मिल्छ।"
+      },
+      {
+        "stem": "We hope to finish the syllabus",
+        "answerKey": "A",
+        "explanationEn": "'by the end of this month' sets the deadline for completing the syllabus.",
+        "explanationNp": "यो महिनाको अन्त्यसम्ममा पाठ्यक्रम सक्ने समयसीमा जनाउन 'by the end of this month' मिल्छ।"
       }
     ]
   },
   {
-    "id": "matching-set-3",
-    "title": "Practice Set 3: Inversion & Correlatives",
+    "title": "Question 2: Sentence Matching (Set 3)",
     "columnB": [
-      { "key": "a", "text": "while the lights went out." },
-      { "key": "b", "text": "she would have scored an A." },
-      { "key": "c", "text": "that nobody could solve it." },
-      { "key": "d", "text": "than it started pouring with rain." },
-      { "key": "e", "text": "he managed to catch the bus." }
+      { "key": "A", "text": "unless you practice speaking daily." },
+      { "key": "B", "text": "so that everyone could hear." },
+      { "key": "C", "text": "since she moved to Kathmandu." },
+      { "key": "D", "text": "made of pure brass." },
+      { "key": "E", "text": "where the old banyan tree stood." },
+      { "key": "F", "text": "for nearly two hours." }
     ],
     "items": [
       {
-        "stem": "If she had studied harder for the test,",
-        "answerKey": "b",
-        "explanationEn": "Third conditional: 'If + had + V3' matches with 'would have + V3'.",
-        "explanationNp": "यदि उनले परीक्षाको लागि अझै कडा मेहनत गरेकी भए, 'ए' ग्रेड ल्याउने थिइन्।"
+        "stem": "You will not gain fluency",
+        "answerKey": "A",
+        "explanationEn": "'unless you practice speaking daily' states the negative condition preventing fluency.",
+        "explanationNp": "दैनिक बोल्ने अभ्यास नगरेसम्म धाराप्रवाह नहुने सर्त देखाउन 'unless you practice speaking daily' मिल्छ।"
       },
       {
-        "stem": "No sooner had we stepped outside",
-        "answerKey": "d",
-        "explanationEn": "'No sooner... had' always pairs with 'than' for immediate sequence.",
-        "explanationNp": "'No sooner' सँग सधैँ 'than' को जोडी हुन्छ: बाहिर निस्कन नपाउँदै पानी पर्न थाल्यो।"
+        "stem": "The speaker used a microphone",
+        "answerKey": "B",
+        "explanationEn": "'so that everyone could hear' gives the purpose of using the microphone.",
+        "explanationNp": "सबैले सुन्न सकून् भन्ने उद्देश्य देखाउन 'so that everyone could hear' मिल्छ।"
       },
       {
-        "stem": "We were having dinner",
-        "answerKey": "a",
-        "explanationEn": "Connects an ongoing past action with a sudden interruption.",
-        "explanationNp": "हामी खाना खाँदै थियौं, त्यतिबेला बत्ती गयो।"
+        "stem": "They gathered near the crossroads",
+        "answerKey": "E",
+        "explanationEn": "'where the old banyan tree stood' is a relative clause specifying the meeting place.",
+        "explanationNp": "जहाँ पुरानो बरको रूख थियो भन्ने स्थान चिनाउन 'where the old banyan tree stood' मिल्छ।"
       },
       {
-        "stem": "The math problem was so difficult",
-        "answerKey": "c",
-        "explanationEn": "'so + adjective + that' shows extreme degree and its consequence.",
-        "explanationNp": "गणितको समस्या यति गाह्रो थियो कि कसैले पनि हल गर्न सकेन।"
+        "stem": "We have been waiting at the clinic",
+        "answerKey": "F",
+        "explanationEn": "'for nearly two hours' indicates the duration of waiting.",
+        "explanationNp": "पर्खिएको समय अवधि (Duration) देखाउन 'for nearly two hours' मिल्छ।"
       },
       {
-        "stem": "Despite being late,",
-        "answerKey": "e",
-        "explanationEn": "'Despite' introduces contrast before a positive outcome.",
-        "explanationNp": "ढिला भएको बाबजुद पनि, उसले बस समात्न सफल भयो।"
-      }
-    ]
-  },
-  {
-    "id": "matching-set-4",
-    "title": "Practice Set 4: Scarcely, Too...To & Inversion",
-    "columnB": [
-      { "key": "a", "text": "unless you give it back." },
-      { "key": "b", "text": "when the phone started ringing." },
-      { "key": "c", "text": "she speaks English." },
-      { "key": "d", "text": "I would have baked a cake." },
-      { "key": "e", "text": "to drive a heavy vehicle." }
-    ],
-    "items": [
-      {
-        "stem": "Scarcely had I reached the office",
-        "answerKey": "b",
-        "explanationEn": "'Scarcely' (and 'Hardly') pairs with 'when' to show immediate sequence.",
-        "explanationNp": "'Scarcely' सँग सधैँ 'when' प्रयोग हुन्छ: अफिस पुग्न नपाउँदै फोन बज्न थाल्यो।"
-      },
-      {
-        "stem": "She speaks French as well as",
-        "answerKey": "c",
-        "explanationEn": "'as well as' compares two equal skills.",
-        "explanationNp": "उनले अंग्रेजी जसरी बोल्छिन्, फ्रेन्च पनि त्यसरी नै राम्ररी बोल्छिन्।"
-      },
-      {
-        "stem": "I will never forgive you",
-        "answerKey": "a",
-        "explanationEn": "'unless' introduces a strict future condition.",
-        "explanationNp": "जबसम्म तिमी यो फिर्ता गर्दैनौ, म तिमीलाई कहिल्यै माफ गर्नेछैन।"
-      },
-      {
-        "stem": "Had I known you were coming,",
-        "answerKey": "d",
-        "explanationEn": "Inverted third conditional ('Had I known' = 'If I had known').",
-        "explanationNp": "यदि मलाई तिमी आउँदैछौ भन्ने थाहा भएको भए, म केक बनाउने थिएँ।"
-      },
-      {
-        "stem": "He is too young",
-        "answerKey": "e",
-        "explanationEn": "'too + adjective + to + V1' expresses excess preventing an action.",
-        "explanationNp": "उनी ठूलो गाडी चलाउनको लागि धेरै नै सानो छन्।"
+        "stem": "She has improved her typing speed",
+        "answerKey": "C",
+        "explanationEn": "'since she moved to Kathmandu' marks the starting point of the ongoing improvement.",
+        "explanationNp": "काठमाडौँ सरेदेखिको सुरुवाती समय जनाउन 'since she moved to Kathmandu' मिल्छ।"
       }
     ]
   }
