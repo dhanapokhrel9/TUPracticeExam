@@ -69,5 +69,62 @@
       "Active: Workers are building a new bridge. → Passive: A new bridge is being built by workers.",
       "Active: He had brought the books before leaving. → Passive: The books had been brought before he left."
     ]
+  },
+  {
+    "id": "q5-conjunctions",
+    "tag": "Grammar",
+    "title": "5. Conjunctions (Connectors)",
+    "rulesEn": [
+      "Reason / Cause: 'because', 'since', and 'as' introduce why something happened.",
+      "Contrast: 'although', 'even though', and 'yet' join two opposite ideas.",
+      "Purpose: 'so that' is followed by Subject + Modal (e.g., can, could) + V1.",
+      "Condition & Warning: 'unless' means 'if not'; 'lest' means 'for fear that' and pairs with 'should'.",
+      "Correlative Pairs: 'not only ... but also', 'neither ... nor', 'either ... or'."
+    ],
+    "explanationNp": "Conjunctions ले शब्द वा वाक्यहरूलाई जोड्छन्। कारण देखाउन 'because', विपरीत अवस्था देखाउन 'although/yet', उद्देश्यका लागि 'so that', सर्तका लागि 'unless', र जोडी शब्दमा 'not only ... but also' प्रयोग गरिन्छ।",
+    "examples": [
+      "I bought those books because they were interesting.",
+      "Even though she was tired, she finished her lesson plan.",
+      "He worked hard so that he could pass the exam.",
+      "Walk carefully lest you should fall down."
+    ]
+  },
+  {
+    "id": "q6-prepositions-rules",
+    "tag": "Grammar",
+    "title": "6. Prepositions (Time, Place & Fixed Pairs)",
+    "rulesEn": [
+      "Time: 'since' = starting point (since 2018); 'for' = duration (for three hours); 'by' = deadline (by Friday).",
+      "Days / Dates / Cities: 'on' for days (on Monday); 'in' for cities, months, and years (in Kathmandu, in July).",
+      "Distribution: 'between' = two people/things; 'among' = three or more.",
+      "Movement: 'onto' shows movement onto a surface (jumped onto the table).",
+      "Fixed Collocations: 'fond of', 'prevent from', 'accuse of', 'depend on', 'apologize for', 'good at', 'die of' (disease)."
+    ],
+    "explanationNp": "निश्चित सुरुवाती समयका लागि 'since', समयको अवधिका लागि 'for', दुई पक्षबीच 'between', तीन वा बढीबीच 'among', र बारको नाम अगाडि 'on' प्रयोग हुन्छ। केही शब्दहरूसँग सधैँ निश्चित Preposition लाग्छ (जस्तै: fond of, depend on, good at)।",
+    "examples": [
+      "He has been living in Kathmandu since 2018.",
+      "Divide these sweets among the four children.",
+      "She is very fond of listening to classical music.",
+      "The success of the event depends on careful planning."
+    ]
+  },
+  {
+    "id": "q7-modals",
+    "tag": "Grammar",
+    "title": "7. Modal Verbs (Can, Could, May, Might, Must, Ought to)",
+    "rulesEn": [
+      "Always followed by the base verb (V1) without 'to' (except 'ought to').",
+      "Ability: 'can' (present ability); 'could' (past ability).",
+      "Permission & Possibility: 'may' (formal permission / possibility); 'might' (weaker possibility).",
+      "Certainty & Prohibition: 'must' (strong logical deduction or obligation); 'must not' (strict prohibition).",
+      "Advice / Moral Duty: 'should' and 'ought to' express recommendation or social/moral duty."
+    ],
+    "explanationNp": "Modal verbs पछि सधैँ क्रियाको पहिलो रूप (V1) लाग्छ ('ought to' बाहेक)। क्षमता जनाउन 'can/could', औपचारिक अनुमति माग्न 'may', सम्भावनामा 'might', पक्का अनुमान/अनिवार्यतामा 'must', र नैतिक कर्तव्य वा सल्लाहका लागि 'should/ought to' प्रयोग गरिन्छ।",
+    "examples": [
+      "May I come in, sir? (formal permission)",
+      "I am sure there must be somebody in the room. (certainty)",
+      "You must not smoke inside the hospital building. (prohibition)",
+      "You ought to respect your elders and teachers. (moral duty)"
+    ]
   }
 ]
