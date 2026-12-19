@@ -36,6 +36,7 @@
         <button class="sub-tab-btn" data-category="wordchoice">Word Choice</button>
         <button class="sub-tab-btn" data-category="matching">Matching Exercise</button>
         <button class="sub-tab-btn" data-category="other">Grammar &amp; Rearrange</button>
+        <button class="sub-tab-btn" data-category="translations">Daily Sentences</button>
       </div>
 
       <!-- VIEW A: Standard Fill-in Exercises (Articles) -->
@@ -144,6 +145,36 @@
         <div class="nav-controls">
           <button id="prev-gr-btn">Previous</button>
           <button id="next-gr-btn">Next</button>
+        </div>
+      </div>
+
+      <!-- VIEW E: Daily Use Sentences (Open Fill-in, No Right/Wrong Grading) -->
+      <div class="content-scroll hidden" id="translation-ex-view">
+        <div class="exercise-header">
+          <span id="tr-counter">Problem 1 of 1</span>
+        </div>
+
+        <div class="exercise-card">
+          <div class="ex-type" id="tr-type">Daily Use English Sentences</div>
+          <div class="ex-prompt" id="tr-prompt">Loading prompt...</div>
+          <div class="ex-hint" id="tr-hint"></div>
+
+          <div class="ex-input-area">
+            <textarea id="tr-user-input" placeholder="Write your English sentence here..." rows="3"></textarea>
+          </div>
+
+          <button class="action-btn" id="tr-show-btn">Show Recommended Answer</button>
+
+          <div class="feedback-box hidden" id="tr-feedback-box">
+            <div class="status neutral" id="tr-feedback-status">Recommended Answer</div>
+            <div class="correct-ans" id="tr-feedback-recommended"></div>
+            <div class="explanation" id="tr-feedback-explain"></div>
+          </div>
+        </div>
+
+        <div class="nav-controls">
+          <button id="prev-tr-btn">Previous</button>
+          <button id="next-tr-btn">Next</button>
         </div>
       </div>
     </section>
