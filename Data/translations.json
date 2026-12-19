@@ -1,29 +1,29 @@
 [
   {
     "type": "Daily Use English Sentences",
-    "prompt": "9. हरेक दिन नयाँ कुरा सिक।",
+    "prompt": "हरेक दिन नयाँ कुरा सिक।",
     "hint": "Imperative sentence — start with the base verb.",
     "recommendedAnswers": [
       "Learn something new every day.",
       "Learn new things every day."
     ],
-    "explanationEn": "Both 'Learn something new every day' and 'Learn new things every day' are natural; 'something new' is the closest match to 'नयाँ कुरा'.",
-    "explanationNp": "'हरेक दिन नयाँ कुरा सिक' को सबैभन्दा मिल्दो अनुवाद 'Learn something new every day.' हो।"
+    "explanationEn": "'Learn something new every day' is the most natural match for 'हरेक दिन नयाँ कुरा सिक'.",
+    "explanationNp": "'हरेक दिन नयाँ कुरा सिक' को सबैभन्दा स्वाभाविक अनुवाद 'Learn something new every day.' हो।"
   },
   {
     "type": "Daily Use English Sentences",
-    "prompt": "7. विगतलाई छोडेर अगाडि बढ।",
+    "prompt": "विगतलाई छोडेर अगाडि बढ।",
     "hint": "Combine leaving the past behind with moving forward.",
     "recommendedAnswers": [
       "Leave the past behind and move forward.",
       "Move on from the past."
     ],
     "explanationEn": "Natural phrasing for letting go of past regrets and continuing ahead.",
-    "explanationNp": "बितेका कुरा बिर्सेर अघि बढ्न 'Leave the past behind and move forward.' वा 'Move on from the past.' भनिन्छ।"
+    "explanationNp": "बितेका कुरा छोडेर अघि बढ्न 'Leave the past behind and move forward.' वा 'Move on from the past.' भनिन्छ।"
   },
   {
     "type": "Daily Use English Sentences",
-    "prompt": "8. आफूलाई कमजोर नसम्झ।",
+    "prompt": "आफूलाई कमजोर नसम्झ।",
     "hint": "Negative imperative using 'Don't'.",
     "recommendedAnswers": [
       "Don't underestimate yourself.",
@@ -35,7 +35,7 @@
   {
     "type": "Daily Use English Sentences",
     "prompt": "आफूमाथि विश्वास राख।",
-    "hint": "Use 'believe in' for trust/confidence.",
+    "hint": "Use 'believe in' for confidence.",
     "recommendedAnswers": [
       "Believe in yourself.",
       "Have faith in yourself."
@@ -51,7 +51,7 @@
       "Never give up.",
       "Don't ever give up."
     ],
-    "explanationEn": "Short, direct encouragement to keep trying.",
+    "explanationEn": "Short encouragement to keep trying.",
     "explanationNp": "हिम्मत नहार्न 'Never give up.' भनिन्छ।"
   },
   {
@@ -62,7 +62,535 @@
       "Even small progress is still progress.",
       "Small progress is still progress."
     ],
-    "explanationEn": "Useful for reminding learners that steady steps count.",
-    "explanationNp": "थोरै भए पनि अगाडि बढ्नु उपलब्धि हो भन्न 'Even small progress is still progress.' प्रयोग हुन्छ।"
+    "explanationEn": "Reminds learners that steady steps count.",
+    "explanationNp": "थोरै भए पनि अगाडि बढ्नु प्रगति नै हो भन्न 'Even small progress is still progress.' प्रयोग हुन्छ।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "मलाई अलि समय चाहिन्छ।",
+    "hint": "Use 'need' + 'some time'.",
+    "recommendedAnswers": [
+      "I need some time.",
+      "I need a little time."
+    ],
+    "explanationEn": "Both 'some time' and 'a little time' work in everyday speech.",
+    "explanationNp": "अलि समय माग्न 'I need some time.' वा 'I need a little time.' भनिन्छ।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "कृपया फेरि भन्नुहोस्।",
+    "hint": "Polite request with 'say that again'.",
+    "recommendedAnswers": [
+      "Please say that again.",
+      "Could you repeat that, please?"
+    ],
+    "explanationEn": "'Could you repeat that' is slightly more formal; 'Please say that again' is direct and polite.",
+    "explanationNp": "फेरि भन्न अनुरोध गर्दा 'Please say that again.' वा 'Could you repeat that, please?' भनिन्छ।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "मलाई बुझ्न गाह्रो भयो।",
+    "hint": "Use 'hard to understand' or 'difficult to follow'.",
+    "recommendedAnswers": [
+      "I found it hard to understand.",
+      "It was difficult for me to understand."
+    ],
+    "explanationEn": "Past tense fits 'भयो'.",
+    "explanationNp": "बुझ्न गाह्रो भएको कुरा बताउन 'I found it hard to understand.' प्रयोग हुन्छ।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "तपाईंको दिन शुभ रहोस्।",
+    "hint": "Standard greeting.",
+    "recommendedAnswers": [
+      "Have a good day.",
+      "Have a nice day."
+    ],
+    "explanationEn": "Standard polite farewell/greeting.",
+    "explanationNp": "शुभ दिनको कामना गर्न 'Have a good day.' भनिन्छ।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "म अहिले व्यस्त छु।",
+    "hint": "Present continuous or state with 'busy'.",
+    "recommendedAnswers": [
+      "I am busy right now.",
+      "I'm busy at the moment."
+    ],
+    "explanationEn": "'Right now' and 'at the moment' both match 'अहिले'.",
+    "explanationNp": "अहिले व्यस्त छु भन्न 'I am busy right now.' भनिन्छ।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "के तपाईं मलाई मद्दत गर्न सक्नुहुन्छ?",
+    "hint": "Polite question with 'Could' or 'Can'.",
+    "recommendedAnswers": [
+      "Could you help me?",
+      "Can you help me, please?"
+    ],
+    "explanationEn": "'Could you' is softer than 'Can you'.",
+    "explanationNp": "मद्दत माग्न 'Could you help me?' वा 'Can you help me?' प्रयोग हुन्छ।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "म पछि फोन गर्छु।",
+    "hint": "Future decision with 'will' or 'call you back'.",
+    "recommendedAnswers": [
+      "I'll call you later.",
+      "I will call you back later."
+    ],
+    "explanationEn": "'Call back' is common when returning a call.",
+    "explanationNp": "पछि फोन गर्छु भन्न 'I'll call you later.' भनिन्छ।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "ढिलो भएकोमा माफ गर्नुहोस्।",
+    "hint": "Apology for being late.",
+    "recommendedAnswers": [
+      "Sorry for being late.",
+      "I'm sorry I'm late."
+    ],
+    "explanationEn": "'Sorry for + -ing' is a standard apology structure.",
+    "explanationNp": "ढिलो भएकोमा क्षमा माग्न 'Sorry for being late.' भनिन्छ।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "आज मौसम कस्तो छ?",
+    "hint": "Question about the weather.",
+    "recommendedAnswers": [
+      "How is the weather today?",
+      "What's the weather like today?"
+    ],
+    "explanationEn": "Both questions are equally natural.",
+    "explanationNp": "मौसमबारे सोध्न 'How is the weather today?' वा 'What's the weather like today?' भनिन्छ।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "बाहिर पानी परिरहेको छ।",
+    "hint": "Present continuous with 'raining'.",
+    "recommendedAnswers": [
+      "It is raining outside.",
+      "It's raining out there."
+    ],
+    "explanationEn": "Use dummy subject 'It' for weather.",
+    "explanationNp": "मौसमको वाक्यमा 'It' कर्ता प्रयोग हुन्छ: 'It is raining outside.'"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "म घर पुग्न लागेँ।",
+    "hint": "Use 'about to' or 'almost home'.",
+    "recommendedAnswers": [
+      "I'm almost home.",
+      "I'm about to reach home."
+    ],
+    "explanationEn": "'I'm almost home' is the most natural in conversation.",
+    "explanationNp": "घर पुग्न लागेको जनाउन 'I'm almost home.' बोलचालमा बढी चल्छ।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "के तिमी तयार छौ?",
+    "hint": "Simple question with 'ready'.",
+    "recommendedAnswers": [
+      "Are you ready?",
+      "Are you all set?"
+    ],
+    "explanationEn": "'All set' is an informal alternative.",
+    "explanationNp": "तयार छौ कि छैन सोध्न 'Are you ready?' भनिन्छ।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "मलाई यसको बारेमा थाहा छैन।",
+    "hint": "Use 'don't know about'.",
+    "recommendedAnswers": [
+      "I don't know about that.",
+      "I have no idea about this."
+    ],
+    "explanationEn": "'I have no idea' is slightly more emphatic.",
+    "explanationNp": "थाहा छैन भन्न 'I don't know about that.' वा 'I have no idea.' प्रयोग हुन्छ।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "चिन्ता नगर, सब ठीक हुन्छ।",
+    "hint": "Reassurance with 'Don't worry'.",
+    "recommendedAnswers": [
+      "Don't worry, everything will be okay.",
+      "Don't worry, it'll be fine."
+    ],
+    "explanationEn": "Everyday comforting phrase.",
+    "explanationNp": "आश्वस्त पार्न 'Don't worry, everything will be okay.' भनिन्छ।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "मलाई भोक लागेको छ।",
+    "hint": "Use 'hungry', not 'having hunger'.",
+    "recommendedAnswers": [
+      "I'm hungry.",
+      "I feel hungry."
+    ],
+    "explanationEn": "English uses the adjective 'hungry' with 'be'.",
+    "explanationNp": "भोक लागेको छ भन्न 'I'm hungry.' प्रयोग हुन्छ।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "मलाई तिर्खा लागेको छ।",
+    "hint": "Use 'thirsty'.",
+    "recommendedAnswers": [
+      "I'm thirsty.",
+      "Could I have some water?"
+    ],
+    "explanationEn": "'I'm thirsty' is the direct translation.",
+    "explanationNp": "तिर्खा लागेको छ भन्न 'I'm thirsty.' भनिन्छ।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "कृपया ढोका बन्द गर्नुहोस्।",
+    "hint": "Imperative with 'close' or 'shut'.",
+    "recommendedAnswers": [
+      "Please close the door.",
+      "Please shut the door."
+    ],
+    "explanationEn": "Both 'close' and 'shut' are natural.",
+    "explanationNp": "ढोका बन्द गर्न 'Please close the door.' भनिन्छ।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "यहाँ कति पर्खने?",
+    "hint": "Question with 'How long'.",
+    "recommendedAnswers": [
+      "How long should I wait here?",
+      "How long do we have to wait?"
+    ],
+    "explanationEn": "'How long' asks about duration.",
+    "explanationNp": "कति समय पर्खने भनेर सोध्न 'How long should I wait here?' भनिन्छ।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "म भोलि बिहान उठ्छु।",
+    "hint": "Use 'wake up' or 'get up'.",
+    "recommendedAnswers": [
+      "I'll wake up early tomorrow morning.",
+      "I'm getting up early tomorrow."
+    ],
+    "explanationEn": "'Wake up' is opening eyes; 'get up' is leaving bed.",
+    "explanationNp": "भोलि बिहान उठ्ने कुरा गर्न 'I'll wake up tomorrow morning.' भनिन्छ।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "मलाई यो मन पर्‍यो।",
+    "hint": "Past tense of 'like'.",
+    "recommendedAnswers": [
+      "I liked this.",
+      "I really liked it."
+    ],
+    "explanationEn": "Use past tense for 'मन पर्‍यो'.",
+    "explanationNp": "मन पर्‍यो भन्न 'I liked this.' भनिन्छ।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "यो कति हो?",
+    "hint": "Asking price.",
+    "recommendedAnswers": [
+      "How much is this?",
+      "How much does this cost?"
+    ],
+    "explanationEn": "Standard shopping question.",
+    "explanationNp": "मूल्य सोध्न 'How much is this?' भनिन्छ।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "के तिमी मसँग सहमत छौ?",
+    "hint": "Use 'agree with'.",
+    "recommendedAnswers": [
+      "Do you agree with me?",
+      "Are you on the same page?"
+    ],
+    "explanationEn": "'Agree with' is the standard verb + preposition.",
+    "explanationNp": "सहमति सोध्न 'Do you agree with me?' भनिन्छ।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "म कोसिस गरिरहेको छु।",
+    "hint": "Present continuous with 'trying'.",
+    "recommendedAnswers": [
+      "I'm trying.",
+      "I'm doing my best."
+    ],
+    "explanationEn": "'I'm trying' is concise and natural.",
+    "explanationNp": "कोसिस गर्दैछु भन्न 'I'm trying.' भनिन्छ।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "अहिले कति बज्यो?",
+    "hint": "Asking the time.",
+    "recommendedAnswers": [
+      "What time is it?",
+      "What time is it right now?"
+    ],
+    "explanationEn": "Standard time question.",
+    "explanationNp": "समय सोध्न 'What time is it?' भनिन्छ।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "मलाई थकाइ लागेको छ।",
+    "hint": "Use 'tired'.",
+    "recommendedAnswers": [
+      "I'm tired.",
+      "I feel exhausted."
+    ],
+    "explanationEn": "'Exhausted' means very tired.",
+    "explanationNp": "थकाइ लागेको छ भन्न 'I'm tired.' भनिन्छ।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "मलाई एक कप चिया दिनुहोस्।",
+    "hint": "Polite request with 'Could I have' or 'Can I get'.",
+    "recommendedAnswers": [
+      "Could I have a cup of tea, please?",
+      "Can I get a cup of tea?"
+    ],
+    "explanationEn": "Polite ordering phrase.",
+    "explanationNp": "चिया माग्न 'Could I have a cup of tea, please?' भनिन्छ।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "ध्यान दिएर सुन।",
+    "hint": "Use 'listen carefully'.",
+    "recommendedAnswers": [
+      "Listen carefully.",
+      "Pay close attention."
+    ],
+    "explanationEn": "'Pay close attention' is a strong alternative.",
+    "explanationNp": "ध्यान दिएर सुन्न 'Listen carefully.' भनिन्छ।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "मलाई त्यो कुरा बिर्सिएँ।",
+    "hint": "Past tense of 'forget'.",
+    "recommendedAnswers": [
+      "I forgot about that.",
+      "I forgot."
+    ],
+    "explanationEn": "'Forget about' is common in speech.",
+    "explanationNp": "बिर्सिएँ भन्न 'I forgot about that.' भनिन्छ।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "तिमी कहाँ बस्छौ?",
+    "hint": "Question with 'where' + 'live'.",
+    "recommendedAnswers": [
+      "Where do you live?",
+      "Where are you staying?"
+    ],
+    "explanationEn": "'Where do you live' asks for permanent residence.",
+    "explanationNp": "बस्ने ठाउँ सोध्न 'Where do you live?' भनिन्छ।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "म आज घरमै छु।",
+    "hint": "Use 'at home'.",
+    "recommendedAnswers": [
+      "I'm at home today.",
+      "I'm staying home today."
+    ],
+    "explanationEn": "'At home' is standard.",
+    "explanationNp": "घरमै छु भन्न 'I'm at home today.' भनिन्छ।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "यो धेरै महँगो छ।",
+    "hint": "Use 'expensive' or 'pricey'.",
+    "recommendedAnswers": [
+      "This is too expensive.",
+      "That's pretty expensive."
+    ],
+    "explanationEn": "'Too expensive' implies you won't buy it because of price.",
+    "explanationNp": "धेरै महँगो छ भन्न 'This is too expensive.' भनिन्छ।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "मलाई अङ्ग्रेजी सिक्न मन छ।",
+    "hint": "Use 'want to learn' or 'would like to learn'.",
+    "recommendedAnswers": [
+      "I want to learn English.",
+      "I'd like to learn English."
+    ],
+    "explanationEn": "'I'd like to' sounds slightly more polite.",
+    "explanationNp": "अङ्ग्रेजी सिक्न मन छ भन्न 'I want to learn English.' भनिन्छ।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "अभ्यासले मान्छेलाई निपुण बनाउँछ।",
+    "hint": "Well-known proverb.",
+    "recommendedAnswers": [
+      "Practice makes perfect.",
+      "Consistent practice builds skill."
+    ],
+    "explanationEn": "Classic English idiom.",
+    "explanationNp": "अभ्यासको महत्त्व देखाउन 'Practice makes perfect.' भनिन्छ।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "हामी चाँडै भेटौँला।",
+    "hint": "Friendly parting phrase.",
+    "recommendedAnswers": [
+      "See you soon.",
+      "Let's catch up soon."
+    ],
+    "explanationEn": "Natural goodbye.",
+    "explanationNp": "चाँडै भेटौँला भन्न 'See you soon.' भनिन्छ।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "मलाई ढिलो हुँदैछ।",
+    "hint": "Use 'running late' or 'going to be late'.",
+    "recommendedAnswers": [
+      "I'm running late.",
+      "I'm going to be late."
+    ],
+    "explanationEn": "'Running late' is very common in daily English.",
+    "explanationNp": "ढिलो हुँदैछ भन्न 'I'm running late.' भनिन्छ।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "के तिमीलाई पक्का छ?",
+    "hint": "Use 'Are you sure'.",
+    "recommendedAnswers": [
+      "Are you sure?",
+      "Are you certain about that?"
+    ],
+    "explanationEn": "Short confirmation question.",
+    "explanationNp": "पक्का छ कि छैन सोध्न 'Are you sure?' भनिन्छ।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "मलाई यो विचार मन पर्‍यो।",
+    "hint": "Use 'like the idea'.",
+    "recommendedAnswers": [
+      "I like that idea.",
+      "That sounds like a good idea."
+    ],
+    "explanationEn": "Natural response to a suggestion.",
+    "explanationNp": "सुझाव मन पर्दा 'I like that idea.' भनिन्छ।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "कृपया बिस्तारै बोल्नुहोस्।",
+    "hint": "Use 'speak slowly'.",
+    "recommendedAnswers": [
+      "Please speak slowly.",
+      "Could you slow down a bit, please?"
+    ],
+    "explanationEn": "Helpful phrase for learners.",
+    "explanationNp": "बिस्तारै बोल्न अनुरोध गर्दा 'Please speak slowly.' भनिन्छ।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "म भोलि परीक्षा दिँदैछु।",
+    "hint": "Use 'taking an exam'.",
+    "recommendedAnswers": [
+      "I'm taking an exam tomorrow.",
+      "I have an exam tomorrow."
+    ],
+    "explanationEn": "English speakers say 'take an exam', not 'give an exam'.",
+    "explanationNp": "अङ्ग्रेजीमा परीक्षा दिँदैछु भन्न 'I'm taking an exam tomorrow.' भनिन्छ।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "तपाईंको सुझावका लागि धन्यवाद।",
+    "hint": "Use 'Thank you for your suggestion/advice'.",
+    "recommendedAnswers": [
+      "Thank you for your advice.",
+      "Thanks for the suggestion."
+    ],
+    "explanationEn": "'Advice' is uncountable; 'suggestion' is countable.",
+    "explanationNp": "सल्लाहका लागि धन्यवाद दिन 'Thank you for your advice.' भनिन्छ।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "आज धेरै गर्मी छ।",
+    "hint": "Use 'It's really hot today'.",
+    "recommendedAnswers": [
+      "It's really hot today.",
+      "It's very warm today."
+    ],
+    "explanationEn": "Weather expression with 'It'.",
+    "explanationNp": "गर्मी छ भन्न 'It's really hot today.' भनिन्छ।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "मलाई पानी पिउन मन छ।",
+    "hint": "Use 'want to drink water'.",
+    "recommendedAnswers": [
+      "I want to drink some water.",
+      "I could use some water."
+    ],
+    "explanationEn": "Everyday request/statement.",
+    "explanationNp": "पानी पिउन मन छ भन्न 'I want to drink some water.' भनिन्छ।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "सबै कुरा समयमै सकियो।",
+    "hint": "Past tense with 'on time' or 'in time'.",
+    "recommendedAnswers": [
+      "Everything finished on time.",
+      "We finished everything on time."
+    ],
+    "explanationEn": "'On time' means at the scheduled time.",
+    "explanationNp": "समयमै सकियो भन्न 'Everything finished on time.' भनिन्छ।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "मलाई आफ्नो फोन भेटिएन।",
+    "hint": "Use 'can't find' or 'couldn't find'.",
+    "recommendedAnswers": [
+      "I can't find my phone.",
+      "I couldn't find my phone."
+    ],
+    "explanationEn": "Use 'can't find' for the present situation.",
+    "explanationNp": "फोन नभेटिँदा 'I can't find my phone.' भनिन्छ।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "के तिमीलाई यो अर्थ थाहा छ?",
+    "hint": "Use 'know what this means'.",
+    "recommendedAnswers": [
+      "Do you know what this means?",
+      "Do you know the meaning of this?"
+    ],
+    "explanationEn": "Both questions are natural.",
+    "explanationNp": "अर्थ सोध्न 'Do you know what this means?' भनिन्छ।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "मलाई पढ्न रमाइलो लाग्छ।",
+    "hint": "Use 'enjoy reading' or 'like to read'.",
+    "recommendedAnswers": [
+      "I enjoy reading.",
+      "I love reading."
+    ],
+    "explanationEn": "'Enjoy' is followed by a gerund (-ing).",
+    "explanationNp": "पढ्न रमाइलो लाग्छ भन्न 'I enjoy reading.' भनिन्छ।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "हामी अब सुरु गरौँ।",
+    "hint": "Suggestion with 'Let's'.",
+    "recommendedAnswers": [
+      "Let's get started.",
+      "Let's start now."
+    ],
+    "explanationEn": "'Let's get started' is very natural.",
+    "explanationNp": "सुरु गरौँ भन्न 'Let's get started.' भनिन्छ।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "सधैँ सत्य बोल।",
+    "hint": "Imperative with 'tell the truth'.",
+    "recommendedAnswers": [
+      "Always tell the truth.",
+      "Always be honest."
+    ],
+    "explanationEn": "'Tell the truth' is the fixed collocation.",
+    "explanationNp": "सधैँ सत्य बोल्न 'Always tell the truth.' भनिन्छ।"
   }
 ]
