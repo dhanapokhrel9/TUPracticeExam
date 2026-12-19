@@ -1,0 +1,68 @@
+[
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "9. हरेक दिन नयाँ कुरा सिक।",
+    "hint": "Imperative sentence — start with the base verb.",
+    "recommendedAnswers": [
+      "Learn something new every day.",
+      "Learn new things every day."
+    ],
+    "explanationEn": "Both 'Learn something new every day' and 'Learn new things every day' are natural; 'something new' is the closest match to 'नयाँ कुरा'.",
+    "explanationNp": "'हरेक दिन नयाँ कुरा सिक' को सबैभन्दा मिल्दो अनुवाद 'Learn something new every day.' हो।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "7. विगतलाई छोडेर अगाडि बढ।",
+    "hint": "Combine leaving the past behind with moving forward.",
+    "recommendedAnswers": [
+      "Leave the past behind and move forward.",
+      "Move on from the past."
+    ],
+    "explanationEn": "Natural phrasing for letting go of past regrets and continuing ahead.",
+    "explanationNp": "बितेका कुरा बिर्सेर अघि बढ्न 'Leave the past behind and move forward.' वा 'Move on from the past.' भनिन्छ।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "8. आफूलाई कमजोर नसम्झ।",
+    "hint": "Negative imperative using 'Don't'.",
+    "recommendedAnswers": [
+      "Don't underestimate yourself.",
+      "Do not think of yourself as weak."
+    ],
+    "explanationEn": "'Don't underestimate yourself' is the most idiomatic way to express this idea.",
+    "explanationNp": "आफूलाई कम नठान्न 'Don't underestimate yourself.' सबैभन्दा स्वाभाविक वाक्य हो।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "आफूमाथि विश्वास राख।",
+    "hint": "Use 'believe in' for trust/confidence.",
+    "recommendedAnswers": [
+      "Believe in yourself.",
+      "Have faith in yourself."
+    ],
+    "explanationEn": "'Believe in yourself' expresses confidence in your own abilities.",
+    "explanationNp": "आफ्नो क्षमतामा भरोसा राख्न 'Believe in yourself.' प्रयोग गरिन्छ।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "कहिले पनि हार नमान।",
+    "hint": "Negative imperative with 'give up'.",
+    "recommendedAnswers": [
+      "Never give up.",
+      "Don't ever give up."
+    ],
+    "explanationEn": "Short, direct encouragement to keep trying.",
+    "explanationNp": "हिम्मत नहार्न 'Never give up.' भनिन्छ।"
+  },
+  {
+    "type": "Daily Use English Sentences",
+    "prompt": "सानो प्रगति पनि प्रगति नै हो।",
+    "hint": "Start with 'Even small progress...'.",
+    "recommendedAnswers": [
+      "Even small progress is still progress.",
+      "Small progress is still progress."
+    ],
+    "explanationEn": "Useful for reminding learners that steady steps count.",
+    "explanationNp": "थोरै भए पनि अगाडि बढ्नु उपलब्धि हो भन्न 'Even small progress is still progress.' प्रयोग हुन्छ।"
+  }
+]
