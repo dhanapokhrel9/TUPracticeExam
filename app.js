@@ -4,12 +4,14 @@ let allExercisesData = [];
 let filteredExercises = [];
 let wordChoiceData = [];
 let matchingSetsData = [];
+let translationsData = [];
 
-let currentCategory = 'articles'; // 'articles' | 'wordchoice' | 'matching' | 'other'
+let currentCategory = 'articles'; // 'articles' | 'wordchoice' | 'matching' | 'other' | 'translations'
 let currentExIndex = 0;
 let currentWcIndex = 0;
 let currentMatchIndex = 0;
 let currentGrIndex = 0;
+let currentTrIndex = 0;
 
 // DOM Elements - Primary Tabs
 const conceptsContainer = document.getElementById('concepts-container');
@@ -24,6 +26,7 @@ const standardExView = document.getElementById('standard-ex-view');
 const wordchoiceExView = document.getElementById('wordchoice-ex-view');
 const matchingExView = document.getElementById('matching-ex-view');
 const grExView = document.getElementById('gr-ex-view');
+const translationExView = document.getElementById('translation-ex-view');
 
 // DOM Elements - Standard Exercises (Articles)
 const exCounter = document.getElementById('ex-counter');
@@ -77,20 +80,36 @@ const grFeedbackExplain = document.getElementById('gr-feedback-explain');
 const prevGrBtn = document.getElementById('prev-gr-btn');
 const nextGrBtn = document.getElementById('next-gr-btn');
 
+// DOM Elements - Daily Sentences (Recommended Answer Only)
+const trCounter = document.getElementById('tr-counter');
+const trType = document.getElementById('tr-type');
+const trPrompt = document.getElementById('tr-prompt');
+const trHint = document.getElementById('tr-hint');
+const trUserInput = document.getElementById('tr-user-input');
+const trShowBtn = document.getElementById('tr-show-btn');
+const trFeedbackBox = document.getElementById('tr-feedback-box');
+const trFeedbackStatus = document.getElementById('tr-feedback-status');
+const trFeedbackRecommended = document.getElementById('tr-feedback-recommended');
+const trFeedbackExplain = document.getElementById('tr-feedback-explain');
+const prevTrBtn = document.getElementById('prev-tr-btn');
+const nextTrBtn = document.getElementById('next-tr-btn');
+
 // Initialize App
 async function initApp() {
   try {
-    const [conceptsRes, exercisesRes, wordChoiceRes, matchingRes] = await Promise.all([
+    const [conceptsRes, exercisesRes, wordChoiceRes, matchingRes, translationsRes] = await Promise.all([
       fetch('./Data/concepts.json'),
       fetch('./Data/exercises.json'),
       fetch('./Data/wordchoice.json'),
-      fetch('./Data/matching.json')
+      fetch('./Data/matching.json'),
+      fetch('./Data/translations.json')
     ]);
 
     conceptsData = await conceptsRes.json();
     allExercisesData = await exercisesRes.json();
     wordChoiceData = await wordChoiceRes.json();
     matchingSetsData = await matchingRes.json();
+    translationsData = translationsRes.ok ? await translationsRes.json() : [];
 
     renderConcepts();
     switchExerciseCategory(currentCategory);
@@ -146,6 +165,7 @@ function switchExerciseCategory(category) {
   wordchoiceExView.classList.add('hidden');
   matchingExView.classList.add('hidden');
   grExView.classList.add('hidden');
+  translationExView.classList.add('hidden');
 
   if (category === 'wordchoice') {
     wordchoiceExView.classList.remove('hidden');
@@ -153,6 +173,9 @@ function switchExerciseCategory(category) {
   } else if (category === 'matching') {
     matchingExView.classList.remove('hidden');
     loadMatchingSet(currentMatchIndex);
+  } else if (category === 'translations') {
+    translationExView.classList.remove('hidden');
+    loadTranslation(currentTrIndex);
   } else if (category === 'other') {
     filteredExercises = allExercisesData.filter(ex => {
       const t = (ex.type || '').toLowerCase();
@@ -214,6 +237,49 @@ checkBtn.addEventListener('click', () => {
     feedbackStatus.innerText = "✗ Review Answer Below";
     feedbackStatus.className = "status incorrect";
   }
+});
+
+// Render Daily Sentence Translation Item (No Right/Wrong Grading)
+function loadTranslation(index) {
+  if (!Array.isArray(translationsData) || translationsData.length === 0) {
+    trCounter.innerText = 'Problem 0 of 0';
+    trType.innerText = 'No Daily Sentences';
+    trPrompt.innerText = 'Add items to Data/translations.json to practice.';
+    trHint.innerText = '';
+    trUserInput.value = '';
+    trFeedbackBox.classList.add('hidden');
+    return;
+  }
+
+  const safeIndex = Math.max(0, Math.min(index, translationsData.length - 1));
+  currentTrIndex = safeIndex;
+  const item = translationsData[safeIndex];
+
+  trCounter.innerText = `Problem ${safeIndex + 1} of ${translationsData.length}`;
+  trType.innerText = item.type || 'Daily Use English Sentences';
+  trPrompt.innerText = item.prompt || '';
+  trHint.innerText = item.hint ? `Hint: ${item.hint}` : '';
+  trUserInput.value = '';
+  trFeedbackBox.classList.add('hidden');
+}
+
+trShowBtn.addEventListener('click', () => {
+  if (!Array.isArray(translationsData) || translationsData.length === 0) return;
+
+  const item = translationsData[currentTrIndex];
+  const answers = Array.isArray(item.recommendedAnswers)
+    ? item.recommendedAnswers
+    : item.answer
+      ? [item.answer]
+      : [];
+
+  trFeedbackBox.classList.remove('hidden');
+  trFeedbackStatus.innerText = 'Recommended Answer';
+  trFeedbackStatus.className = 'status neutral';
+  trFeedbackRecommended.innerText = answers.length > 1
+    ? `Recommended options:\n• ${answers.join('\n• ')}`
+    : `Recommended: ${answers[0] || ''}`;
+  trFeedbackExplain.innerText = `English: ${item.explanationEn || ''}\nनेपाली: ${item.explanationNp || ''}`;
 });
 
 // Build Multiple-Choice Options Fallback if Missing in JSON
@@ -475,6 +541,19 @@ nextGrBtn.addEventListener('click', () => {
   if (filteredExercises.length === 0) return;
   currentGrIndex = (currentGrIndex + 1) % filteredExercises.length;
   loadGrammarRearrange(currentGrIndex);
+});
+
+// Daily Sentences Navigation
+prevTrBtn.addEventListener('click', () => {
+  if (translationsData.length === 0) return;
+  currentTrIndex = (currentTrIndex - 1 + translationsData.length) % translationsData.length;
+  loadTranslation(currentTrIndex);
+});
+
+nextTrBtn.addEventListener('click', () => {
+  if (translationsData.length === 0) return;
+  currentTrIndex = (currentTrIndex + 1) % translationsData.length;
+  loadTranslation(currentTrIndex);
 });
 
 // Word Choice Navigation
