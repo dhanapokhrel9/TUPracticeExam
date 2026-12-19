@@ -377,7 +377,8 @@ textarea:focus {
 }
 .status.correct { color: var(--success); }
 .status.incorrect { color: var(--error); }
-.correct-ans { font-weight: 600; color: #f1f5f9; }
+.status.neutral { color: var(--accent); }
+.correct-ans { font-weight: 600; color: #f1f5f9; white-space: pre-line; }
 .explanation { color: var(--text-secondary); font-size: 0.8rem; white-space: pre-line; }
 
 /* Navigation Buttons */
